@@ -24,7 +24,12 @@ export const processPage = {
           note: "This sheet, in graphite. Faber-Castell 2H, B, and 2B.",
           image: "graphite",
         },
-        { name: "Markers", detail: "Alcohol-based and water-based" },
+        {
+          name: "Markers",
+          detail: "Alcohol-based and water-based",
+          note: "Alcohol markers. Artify Y423, R503, G406. Ohuhu YR107.\nWater-based markers, all Tombow. 173, 925, 055, 245, 985, 133, 803.",
+          image: "markers",
+        },
         { name: "Dip pens", detail: "G-pen and A-pen with Deleter inks" },
         { name: "Colored pencils", detail: "Wax-based Prismacolor and watercolor pencils" },
         { name: "Watercolor", detail: "Washes, accents, and highlights" },

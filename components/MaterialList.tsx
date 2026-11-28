@@ -3,6 +3,7 @@
 import Image, { type StaticImageData } from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
 import graphite from "@/public/process/graphite.jpg";
+import markers from "@/public/process/markers.jpg";
 
 type Material = {
   name: string;
@@ -15,6 +16,10 @@ const pictures: Record<string, { image: StaticImageData; alt: string }> = {
   graphite: {
     image: graphite,
     alt: "Three Faber-Castell pencils, marked 2H, B, and 2B, lying across a graphite drawing of a figure reaching toward the viewer.",
+  },
+  markers: {
+    image: markers,
+    alt: "The same figure blocked in with marker, Artify and Ohuhu alcohol markers above the sheet and Tombow water-based markers along the right.",
   },
 };
 
@@ -108,7 +113,7 @@ export function MaterialList({ materials }: { materials: readonly Material[] }) 
                 className="h-auto w-full"
               />
               {current.note ? (
-                <figcaption className="mt-2 font-mono text-[11px] uppercase tracking-[0.14em] text-ink/55">
+                <figcaption className="mt-2 whitespace-pre-line font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-ink/55">
                   {current.note}
                 </figcaption>
               ) : null}
