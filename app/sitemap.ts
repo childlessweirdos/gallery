@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/work` },
     { url: `${site.url}/comics` },
     { url: `${site.url}/contact` },
+    { url: `${site.url}/process` },
     { url: `${site.url}/aspects-of-fate` },
     ...getCollections().map((collection) => ({
       url: `${site.url}/work/${collection.slug}`,

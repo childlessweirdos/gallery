@@ -8,6 +8,7 @@ import { site } from "@/content/site";
 export function SiteHeader() {
   const pathname = usePathname();
   const onWork = pathname.startsWith("/work");
+  const onProcess = pathname.startsWith("/process");
   const onKiosk = pathname === "/kiosk";
   const onComics = pathname.startsWith("/comics");
   const onContact = pathname.startsWith("/contact");
@@ -27,7 +28,7 @@ export function SiteHeader() {
           >
             {site.name}
           </Link>
-          <nav className="flex gap-4 font-mono text-[10px] uppercase tracking-[0.14em] sm:gap-5 sm:text-[11px] sm:tracking-[0.16em]">
+          <nav className="flex max-w-full flex-wrap justify-end gap-x-4 gap-y-2 font-mono text-[10px] uppercase tracking-[0.14em] sm:gap-x-5 sm:text-[11px] sm:tracking-[0.16em]">
             <Link
               href="/"
               aria-current={pathname === "/" ? "page" : undefined}
@@ -41,6 +42,13 @@ export function SiteHeader() {
               className="ink-link pb-1"
             >
               Gallery
+            </Link>
+            <Link
+              href="/process"
+              aria-current={onProcess ? "page" : undefined}
+              className="ink-link pb-1"
+            >
+              Process
             </Link>
             <Link
               href="/kiosk"

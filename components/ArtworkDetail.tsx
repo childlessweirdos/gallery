@@ -41,7 +41,15 @@ export function ArtworkDetail({
             {artwork.medium ? (
               <div>
                 <dt className="text-ink/55">Medium</dt>
-                <dd className="normal-case tracking-normal">{artwork.medium}</dd>
+                <dd className="normal-case tracking-normal">
+                {artwork.medium}
+                <Link
+                  href="/process"
+                  className="ink-link mt-2 block w-fit font-mono text-[11px] uppercase tracking-[0.14em]"
+                >
+                  Process
+                </Link>
+              </dd>
               </div>
             ) : null}
             {artwork.dimensions ? (
