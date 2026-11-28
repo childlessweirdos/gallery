@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { MaterialList } from "@/components/MaterialList";
 import { processPage } from "@/content/process";
 import desk from "@/public/process/desk.jpg";
 import materials from "@/public/process/materials.jpg";
@@ -38,21 +39,7 @@ export default function ProcessPage() {
                 {paragraph}
               </p>
             ))}
-            {"materials" in section ? (
-              <dl className="mt-6">
-                {section.materials.map((item) => (
-                  <div
-                    key={item.name}
-                    className="border-t border-ink py-2.5 sm:grid sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-x-4"
-                  >
-                    <dt className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em]">
-                      {item.name}
-                    </dt>
-                    <dd className="font-sans text-sm leading-relaxed">{item.detail}</dd>
-                  </div>
-                ))}
-              </dl>
-            ) : null}
+            {"materials" in section ? <MaterialList materials={section.materials} /> : null}
             {"close" in section ? (
               <p className="mt-4 font-sans text-sm leading-relaxed">{section.close}</p>
             ) : null}

@@ -18,7 +18,12 @@ export const processPage = {
         "I work with a variety of traditional media, often combining several within a single illustration.",
       ],
       materials: [
-        { name: "Graphite", detail: "Pencils of varying hardness" },
+        {
+          name: "Graphite",
+          detail: "Pencils of varying hardness",
+          note: "This sheet, in graphite. Faber-Castell 2H, B, and 2B.",
+          image: "graphite",
+        },
         { name: "Markers", detail: "Alcohol-based and water-based" },
         { name: "Dip pens", detail: "G-pen and A-pen with Deleter inks" },
         { name: "Colored pencils", detail: "Wax-based Prismacolor and watercolor pencils" },
