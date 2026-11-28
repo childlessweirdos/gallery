@@ -1,5 +1,6 @@
 "use server";
 
+import { refresh } from "next/cache";
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { allowBurst } from "@/lib/print-interest";
@@ -14,7 +15,7 @@ export async function openStudio(
   const ip = headerList.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
   const allowed = await allowBurst("studio", ip, 8);
   if (!allowed) return { error: "The gate is busy. Try again in a little while." };
-  const password = String(formData.get("password") ?? "");
+  const password = String(formData.get("password") ?? "").trim();
   if (!passwordMatches(password)) return { error: "That password did not open the studio." };
   const jar = await cookies();
   jar.set(studioCookie.name, sessionValue(), {
@@ -24,6 +25,7 @@ export async function openStudio(
     path: "/studio",
     maxAge: studioCookie.maxAge,
   });
+  refresh();
   redirect("/studio");
 }
 

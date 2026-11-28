@@ -3,7 +3,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 const MONTH = 60 * 60 * 24 * 30;
 
 function studioPassword() {
-  return process.env["STUDIO_PASSWORD"] ?? "";
+  return (process.env["STUDIO_PASSWORD"] ?? "").trim();
 }
 
 export function studioConfigured() {

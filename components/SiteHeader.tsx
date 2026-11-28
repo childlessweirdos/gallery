@@ -22,60 +22,60 @@ export function SiteHeader() {
           <span>{site.issue}</span>
         </div>
         <InkMark className="mt-2 w-16" />
-        <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-2 py-4">
+        <div className="py-4 xl:flex xl:items-baseline xl:justify-between xl:gap-x-5">
           <Link
             href="/"
             className="whitespace-nowrap font-display text-xl leading-none tracking-[-0.03em]"
           >
             {site.name}
           </Link>
-          <nav className="flex max-w-full flex-wrap justify-end gap-x-4 gap-y-2 font-mono text-[10px] uppercase tracking-[0.14em] sm:gap-x-5 sm:text-[11px] sm:tracking-[0.16em]">
+          <nav className="mt-4 flex flex-wrap gap-x-4 gap-y-2 font-mono text-[10px] uppercase tracking-[0.14em] sm:gap-x-5 sm:text-[11px] sm:tracking-[0.16em] xl:mt-0 xl:justify-end">
             <Link
               href="/"
               aria-current={pathname === "/" ? "page" : undefined}
-              className="ink-link pb-1"
+              className="ink-link whitespace-nowrap pb-1"
             >
               Home
             </Link>
             <Link
               href="/work"
               aria-current={onWork ? "page" : undefined}
-              className="ink-link pb-1"
+              className="ink-link whitespace-nowrap pb-1"
             >
               Gallery
             </Link>
             <Link
               href="/process"
               aria-current={onProcess ? "page" : undefined}
-              className="ink-link pb-1"
+              className="ink-link whitespace-nowrap pb-1"
             >
               Process
             </Link>
             <Link
               href="/other-weirdos"
               aria-current={onWeirdos ? "page" : undefined}
-              className="ink-link pb-1"
+              className="ink-link whitespace-nowrap pb-1"
             >
               Other Weirdos
             </Link>
             <Link
               href="/kiosk"
               aria-current={onKiosk ? "page" : undefined}
-              className="ink-link pb-1"
+              className="ink-link whitespace-nowrap pb-1"
             >
               Kiosk
             </Link>
             <Link
               href="/comics"
               aria-current={onComics ? "page" : undefined}
-              className="ink-link pb-1"
+              className="ink-link whitespace-nowrap pb-1"
             >
               Comics
             </Link>
             <Link
               href="/contact"
               aria-current={onContact ? "page" : undefined}
-              className="ink-link pb-1"
+              className="ink-link whitespace-nowrap pb-1"
             >
               Contact
             </Link>

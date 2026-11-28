@@ -5,6 +5,7 @@ import { useState } from "react";
 export function WeirdoSubmit() {
   const [status, setStatus] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState("");
+  const [hasPiece, setHasPiece] = useState(false);
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -15,15 +16,7 @@ export function WeirdoSubmit() {
     try {
       const response = await fetch("/api/weirdos", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: String(data.get("name") ?? ""),
-          url: String(data.get("url") ?? ""),
-          line: String(data.get("line") ?? ""),
-          email: String(data.get("email") ?? ""),
-          permission: data.get("permission") === "yes",
-          company: String(data.get("company") ?? ""),
-        }),
+        body: data,
       });
       const body = (await response.json().catch(() => ({}))) as { error?: string };
       if (!response.ok) {
@@ -96,6 +89,32 @@ export function WeirdoSubmit() {
         <label className="flex items-start gap-2 font-sans text-sm leading-relaxed">
           <input name="permission" type="checkbox" value="yes" required className="mt-1 accent-ink" />
           <span>The name, the line, and the link may be shown on this page.</span>
+        </label>
+        <label className="grid gap-1">
+          <span className="font-mono text-[11px] uppercase tracking-[0.14em]">A piece for the page</span>
+          <input
+            name="banner"
+            type="file"
+            accept="image/jpeg,image/png,image/webp"
+            onChange={(event) => setHasPiece(Boolean(event.currentTarget.files?.[0]))}
+            className="font-sans text-sm file:mr-3 file:border file:border-ink file:bg-transparent file:px-2 file:py-1 file:font-mono file:text-[10px] file:uppercase file:tracking-[0.14em]"
+          />
+          <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-ink/55">
+            Optional. One JPEG, PNG, or WebP, under 600 kilobytes.
+          </span>
+        </label>
+        <label className="flex items-start gap-2 font-sans text-sm leading-relaxed">
+          <input
+            name="bannerPermission"
+            type="checkbox"
+            value="yes"
+            required={hasPiece}
+            className="mt-1 accent-ink"
+          />
+          <span>
+            This piece may be shown on this page beside the link. That is not a license to sell, print,
+            or use it commercially.
+          </span>
         </label>
       </div>
       <input name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" defaultValue="" />

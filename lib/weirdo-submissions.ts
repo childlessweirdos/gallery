@@ -1,3 +1,4 @@
+import { randomBytes } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { allowBurst } from "@/lib/print-interest";
@@ -6,12 +7,18 @@ const LIST_KEY = "weirdo-corners";
 const LOCK_KEY = "weirdo-corners:lock";
 const LIMIT = 400;
 
+export type BannerType = "image/jpeg" | "image/png" | "image/webp";
+
+const BANNER_LIMIT = 600_000;
+
 export type CornerSubmission = {
   name: string;
   url: string;
   line: string;
   email: string;
   at: number;
+  bannerId?: string;
+  bannerType?: BannerType;
 };
 
 function redisEnv() {
@@ -70,6 +77,8 @@ function parseList(raw: unknown): CornerSubmission[] {
     const line = (row as { line?: unknown }).line;
     const email = (row as { email?: unknown }).email;
     const at = (row as { at?: unknown }).at;
+    const bannerId = (row as { bannerId?: unknown }).bannerId;
+    const bannerType = (row as { bannerType?: unknown }).bannerType;
     if (
       typeof name !== "string" ||
       typeof url !== "string" ||
@@ -79,7 +88,15 @@ function parseList(raw: unknown): CornerSubmission[] {
     ) {
       return [];
     }
-    return [{ name, url, line, email, at }];
+    const knownType: BannerType | null =
+      bannerType === "image/jpeg" || bannerType === "image/png" || bannerType === "image/webp"
+        ? bannerType
+        : null;
+    const banner =
+      typeof bannerId === "string" && /^[a-f0-9]{32}$/.test(bannerId) && knownType
+        ? { bannerId, bannerType: knownType }
+        : {};
+    return [{ name, url, line, email, at, ...banner }];
   });
 }
 
@@ -192,4 +209,80 @@ export async function readCorners() {
 
 export async function noteCornerArrival(ip: string) {
   return allowBurst("weirdo-corners", ip, 6);
+}
+
+export function bannerTypeOf(bytes: Buffer): BannerType | null {
+  if (bytes.length >= 3 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) {
+    return "image/jpeg";
+  }
+  if (
+    bytes.length >= 8 &&
+    bytes[0] === 0x89 &&
+    bytes[1] === 0x50 &&
+    bytes[2] === 0x4e &&
+    bytes[3] === 0x47
+  ) {
+    return "image/png";
+  }
+  if (
+    bytes.length >= 12 &&
+    bytes.toString("ascii", 0, 4) === "RIFF" &&
+    bytes.toString("ascii", 8, 12) === "WEBP"
+  ) {
+    return "image/webp";
+  }
+  return null;
+}
+
+export async function pieceFromForm(value: FormDataEntryValue | null) {
+  if (!value || typeof value === "string" || value.size === 0) return null;
+  if (value.size > BANNER_LIMIT) return "That piece is too large. Keep it under 600 kilobytes.";
+  const bytes = Buffer.from(await value.arrayBuffer());
+  const type = bannerTypeOf(bytes);
+  if (!type) return "That piece needs to be a JPEG, PNG, or WebP.";
+  return { bytes, type };
+}
+
+function bannerKey(id: string) {
+  return `weirdo-banner:${id}`;
+}
+
+function bannerFile(id: string) {
+  return path.join(process.cwd(), ".data", "weirdo-banners", id);
+}
+
+export async function saveBanner(id: string, bytes: Buffer) {
+  if (redisEnv()) {
+    await redis(["SET", bannerKey(id), bytes.toString("base64")]);
+    return;
+  }
+  if (process.env.NODE_ENV === "production") throw new Error("The list is not connected.");
+  const file = bannerFile(id);
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, bytes);
+}
+
+export async function readBanner(id: string) {
+  if (!/^[a-f0-9]{32}$/.test(id)) return null;
+  if (redisEnv()) {
+    const raw = await redis(["GET", bannerKey(id)]);
+    if (typeof raw !== "string" || !raw) return null;
+    const bytes = Buffer.from(raw, "base64");
+    const type = bannerTypeOf(bytes);
+    if (!type) return null;
+    return { bytes, type };
+  }
+  if (process.env.NODE_ENV === "production") return null;
+  try {
+    const bytes = await readFile(bannerFile(id));
+    const type = bannerTypeOf(bytes);
+    if (!type) return null;
+    return { bytes, type };
+  } catch {
+    return null;
+  }
+}
+
+export function newBannerId() {
+  return randomBytes(16).toString("hex");
 }

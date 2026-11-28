@@ -18,11 +18,16 @@ function safeHttp(url: string) {
   }
 }
 
+function safeBanner(banner: string | undefined) {
+  if (!banner || !/^\/weirdos\/[a-z0-9-]+\.(jpg|png|webp)$/.test(banner)) return "";
+  return banner;
+}
+
 export default function OtherWeirdosPage() {
   const people = listedWeirdos().flatMap((person) => {
     const url = safeHttp(person.url);
     if (!url) return [];
-    return [{ ...person, url }];
+    return [{ ...person, url, banner: safeBanner(person.banner) }];
   });
 
   return (
@@ -40,6 +45,11 @@ export default function OtherWeirdosPage() {
         <ul className="mt-12 max-w-xl">
           {people.map((person) => (
             <li key={person.url} className="border-t border-ink py-5">
+              {person.banner ? (
+                <a href={person.url} target="_blank" rel="noreferrer" className="mb-4 block">
+                  <img src={person.banner} alt={person.name} className="w-full border border-ink object-cover" />
+                </a>
+              ) : null}
               <p className="font-display text-3xl leading-none tracking-[-0.03em]">{person.name}</p>
               <p className="mt-2 font-sans text-sm leading-relaxed">{person.line}</p>
               <a
@@ -59,7 +69,8 @@ export default function OtherWeirdosPage() {
         <div className="mt-4 space-y-4 font-sans text-sm leading-relaxed">
           <p>
             If you make things and have somewhere you share them, send the corner. Personal sites,
-            portfolios, comics, zines, and social pages are welcome.
+            portfolios, comics, zines, and social pages are welcome. A single image can come along,
+            if you want a piece shown beside the link.
           </p>
           <p>Submissions are read personally. This is a curated collection, not an automated directory.</p>
         </div>

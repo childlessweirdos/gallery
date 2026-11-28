@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { cookies } from "next/headers";
+import { Suspense } from "react";
 import { closeStudio } from "@/app/studio/actions";
 import { StudioGate } from "@/components/StudioGate";
 import { readPrintRequests } from "@/lib/print-interest";
@@ -21,30 +23,41 @@ function when(at: number) {
   }).format(new Date(at));
 }
 
-export default async function StudioPage() {
-  const jar = await cookies();
-
+export default function StudioPage() {
   return (
     <article className="mx-auto w-full max-w-6xl py-10">
       <h1 className="font-display text-5xl leading-[0.9] tracking-[-0.03em]">Studio</h1>
-      {studioConfigured() ? (
-        sessionValid(jar.get(studioCookie.name)?.value) ? (
-          <StudioList />
-        ) : (
-          <>
-            <p className="mt-6 max-w-[36ch] font-sans text-sm leading-relaxed">
-              The lists are behind this gate.
-            </p>
-            <StudioGate />
-          </>
-        )
-      ) : (
-        <p className="mt-6 max-w-[36ch] font-sans text-sm leading-relaxed">
-          The gate is not connected yet.
-        </p>
-      )}
+      <Suspense fallback={<p className="mt-6 font-sans text-sm">Opening.</p>}>
+        <StudioAccess />
+      </Suspense>
     </article>
   );
+}
+
+async function StudioAccess() {
+  await connection();
+  const jar = await cookies();
+
+  if (!studioConfigured()) {
+    return (
+      <p className="mt-6 max-w-[36ch] font-sans text-sm leading-relaxed">
+        The gate is not connected yet.
+      </p>
+    );
+  }
+
+  if (!sessionValid(jar.get(studioCookie.name)?.value)) {
+    return (
+      <>
+        <p className="mt-6 max-w-[36ch] font-sans text-sm leading-relaxed">
+          The lists are behind this gate.
+        </p>
+        <StudioGate />
+      </>
+    );
+  }
+
+  return <StudioList />;
 }
 
 async function StudioList() {
@@ -113,6 +126,18 @@ async function StudioList() {
                 {row.url}
               </a>
               <p className="mt-1 font-sans text-sm">{row.email}</p>
+              {row.bannerId ? (
+                <>
+                  <img
+                    src={`/studio/banner/${row.bannerId}`}
+                    alt=""
+                    className="mt-3 w-full border border-ink object-cover"
+                  />
+                  <p className="mt-2 font-sans text-sm leading-relaxed">
+                    Cleared for this page only, beside the link. Not for sale, print, or any other use.
+                  </p>
+                </>
+              ) : null}
               <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-ink/55">
                 {when(row.at)}
               </p>
