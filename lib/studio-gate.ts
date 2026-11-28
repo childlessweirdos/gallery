@@ -3,11 +3,22 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 const MONTH = 60 * 60 * 24 * 30;
 
 function studioPassword() {
-  return (process.env["STUDIO_PASSWORD"] ?? "").trim();
+  let value = (process.env["STUDIO_PASSWORD"] ?? "").normalize("NFKC").replace(/\u00a0/g, " ").trim();
+  if (
+    (value.startsWith('"') && value.endsWith('"')) ||
+    (value.startsWith("'") && value.endsWith("'"))
+  ) {
+    value = value.slice(1, -1).trim();
+  }
+  return value;
 }
 
 export function studioConfigured() {
   return studioPassword().length >= 8;
+}
+
+export function studioPasswordLength() {
+  return studioPassword().length;
 }
 
 function sign(exp: number) {

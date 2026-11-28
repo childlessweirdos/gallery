@@ -44,6 +44,8 @@ export async function POST(request: Request) {
       email: form.get("email"),
       permission: form.get("permission") === "yes",
       company: form.get("company"),
+      collection: form.get("collection") === "yes",
+      collectionNote: form.get("collectionNote"),
     };
     piece = await pieceFromForm(form.get("banner"));
     if (typeof piece === "string") return json({ error: piece }, 400);

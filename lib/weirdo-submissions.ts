@@ -19,6 +19,8 @@ export type CornerSubmission = {
   at: number;
   bannerId?: string;
   bannerType?: BannerType;
+  collection?: boolean;
+  collectionNote?: string;
 };
 
 function redisEnv() {
@@ -96,7 +98,18 @@ function parseList(raw: unknown): CornerSubmission[] {
       typeof bannerId === "string" && /^[a-f0-9]{32}$/.test(bannerId) && knownType
         ? { bannerId, bannerType: knownType }
         : {};
-    return [{ name, url, line, email, at, ...banner }];
+    const collection = (row as { collection?: unknown }).collection === true;
+    const collectionNote = (row as { collectionNote?: unknown }).collectionNote;
+    const interest =
+      collection || (typeof collectionNote === "string" && collectionNote.length > 0)
+        ? {
+            collection: true,
+            ...(typeof collectionNote === "string" && collectionNote
+              ? { collectionNote }
+              : {}),
+          }
+        : {};
+    return [{ name, url, line, email, at, ...banner, ...interest }];
   });
 }
 
@@ -134,6 +147,8 @@ export function acceptCorner(body: unknown, at: number): CornerSubmission | stri
     email?: unknown;
     permission?: unknown;
     company?: unknown;
+    collection?: unknown;
+    collectionNote?: unknown;
   };
   if (typeof record.company === "string" && record.company.trim()) {
     return { name: "", url: "", line: "", email: "", at };
@@ -150,7 +165,16 @@ export function acceptCorner(body: unknown, at: number): CornerSubmission | stri
   if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return "That address could not be read.";
   }
-  return { name, url, line, email, at };
+  const collectionNote = cleanText(record.collectionNote, 240);
+  const collection = record.collection === true || Boolean(collectionNote);
+  return {
+    name,
+    url,
+    line,
+    email,
+    at,
+    ...(collection ? { collection: true, ...(collectionNote ? { collectionNote } : {}) } : {}),
+  };
 }
 
 function remember(rows: CornerSubmission[], request: CornerSubmission) {

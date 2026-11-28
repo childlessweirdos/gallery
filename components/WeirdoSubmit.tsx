@@ -34,7 +34,7 @@ export function WeirdoSubmit() {
   if (status === "done") {
     return (
       <p className="mt-4 border-t border-ink pt-3 font-sans text-sm leading-relaxed">
-        Sent. If it belongs on the page, it will show up here.
+        Submitted. If it belongs on the page, it will show up here.
       </p>
     );
   }
@@ -116,6 +116,21 @@ export function WeirdoSubmit() {
             or use it commercially.
           </span>
         </label>
+        <label className="flex items-start gap-2 font-sans text-sm leading-relaxed">
+          <input name="collection" type="checkbox" value="yes" className="mt-1 accent-ink" />
+          <span>I would like to display a collection of my work on this site.</span>
+        </label>
+        <label className="grid gap-1">
+          <span className="font-mono text-[11px] uppercase tracking-[0.14em]">About the collection</span>
+          <input
+            name="collectionNote"
+            maxLength={240}
+            className="border border-ink bg-transparent px-3 py-2 font-sans text-sm outline-none"
+          />
+          <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-ink/55">
+            Optional. What you would want to show.
+          </span>
+        </label>
       </div>
       <input name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" defaultValue="" />
       <button
@@ -123,7 +138,7 @@ export function WeirdoSubmit() {
         disabled={status === "sending"}
         className="mt-4 border border-ink px-3 py-2 font-mono text-[11px] uppercase tracking-[0.14em] hover:bg-ink hover:text-paper disabled:opacity-50"
       >
-        {status === "sending" ? "Sending" : "Send the corner"}
+        {status === "sending" ? "Submitting" : "Submit"}
       </button>
       {error ? <p className="mt-2 font-sans text-sm text-vermilion">{error}</p> : null}
     </form>

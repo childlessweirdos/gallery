@@ -5,7 +5,7 @@ import { listedWeirdos } from "@/content/weirdos";
 export const metadata: Metadata = {
   title: "Other Weirdos",
   description:
-    "A growing collection of independent artists, illustrators, makers, and other creative weirdos.",
+    "A growing community of independent artists, illustrators, makers, and other creative weirdos.",
 };
 
 function safeHttp(url: string) {
@@ -36,8 +36,8 @@ export default function OtherWeirdosPage() {
       <div className="mt-6 max-w-xl space-y-4 font-sans text-sm leading-relaxed">
         <p>The internet is full of people making interesting things in their own little corners.</p>
         <p>
-          This is a growing collection of independent artists, illustrators, makers, and other creative
-          weirdos worth spending some time with.
+          I'd like this space to become a growing community of independent artists, illustrators,
+          makers, and other creative weirdos worth spending some time with.
         </p>
         <p>No rankings. No paid placements. Just people making things.</p>
       </div>
@@ -68,11 +68,13 @@ export default function OtherWeirdosPage() {
         <h2 className="font-display text-3xl leading-none tracking-[-0.03em]">Are you another weirdo?</h2>
         <div className="mt-4 space-y-4 font-sans text-sm leading-relaxed">
           <p>
-            If you make things and have somewhere you share them, send the corner. Personal sites,
-            portfolios, comics, zines, and social pages are welcome. A single image can come along,
-            if you want a piece shown beside the link.
+            If you'd like to have a link displayed here to your creative work, please feel free to
+            submit below.
           </p>
-          <p>Submissions are read personally. This is a curated collection, not an automated directory.</p>
+          <p>
+            If you would like to display a collection of your work on our site, please feel free to
+            indicate interest.
+          </p>
         </div>
         <WeirdoSubmit />
       </section>

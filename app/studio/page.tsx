@@ -126,6 +126,12 @@ async function StudioList() {
                 {row.url}
               </a>
               <p className="mt-1 font-sans text-sm">{row.email}</p>
+              {row.collection ? (
+                <p className="mt-2 font-sans text-sm leading-relaxed">
+                  Wants a collection on the site.
+                  {row.collectionNote ? ` ${row.collectionNote}` : ""}
+                </p>
+              ) : null}
               {row.bannerId ? (
                 <>
                   <img
