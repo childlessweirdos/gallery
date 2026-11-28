@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/content/site";
 import { getArtworkCollections, getCollections } from "@/lib/collections";
@@ -290,6 +291,12 @@ export function Kiosk({ artworks }: { artworks: Artwork[] }) {
               </label>
             );
           })}
+          <Link
+            href="/"
+            className="ink-link ml-auto font-mono text-[10px] uppercase tracking-[0.16em]"
+          >
+            Back to the site
+          </Link>
         </div>
       ) : null}
 
