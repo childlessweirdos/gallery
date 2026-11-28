@@ -9,6 +9,7 @@ export function SiteHeader() {
   const pathname = usePathname();
   const onWork = pathname.startsWith("/work");
   const onProcess = pathname.startsWith("/process");
+  const onWeirdos = pathname.startsWith("/other-weirdos");
   const onKiosk = pathname === "/kiosk";
   const onComics = pathname.startsWith("/comics");
   const onContact = pathname.startsWith("/contact");
@@ -49,6 +50,13 @@ export function SiteHeader() {
               className="ink-link pb-1"
             >
               Process
+            </Link>
+            <Link
+              href="/other-weirdos"
+              aria-current={onWeirdos ? "page" : undefined}
+              className="ink-link pb-1"
+            >
+              Other Weirdos
             </Link>
             <Link
               href="/kiosk"

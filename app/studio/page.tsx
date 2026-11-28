@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { closeStudio } from "@/app/studio/actions";
 import { StudioGate } from "@/components/StudioGate";
 import { readPrintRequests } from "@/lib/print-interest";
+import { readCorners } from "@/lib/weirdo-submissions";
 import { sessionValid, studioConfigured, studioCookie } from "@/lib/studio-gate";
 
 export const instant = false;
@@ -32,7 +33,7 @@ export default async function StudioPage() {
         ) : (
           <>
             <p className="mt-6 max-w-[36ch] font-sans text-sm leading-relaxed">
-              The print requests are behind this gate.
+              The lists are behind this gate.
             </p>
             <StudioGate />
           </>
@@ -48,11 +49,18 @@ export default async function StudioPage() {
 
 async function StudioList() {
   let rows: Awaited<ReturnType<typeof readPrintRequests>> = [];
+  let corners: Awaited<ReturnType<typeof readCorners>> = [];
   let failed = false;
+  let cornersFailed = false;
   try {
     rows = await readPrintRequests();
   } catch {
     failed = true;
+  }
+  try {
+    corners = await readCorners();
+  } catch {
+    cornersFailed = true;
   }
 
   return (
@@ -77,6 +85,33 @@ async function StudioList() {
           {rows.map((row) => (
             <li key={`${row.slug}-${row.email}-${row.at}`} className="border-t border-ink py-3">
               <p className="font-mono text-[11px] uppercase tracking-[0.14em]">{row.title}</p>
+              <p className="mt-1 font-sans text-sm">{row.email}</p>
+              <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-ink/55">
+                {when(row.at)}
+              </p>
+            </li>
+          ))}
+        </ul>
+      )}
+      <h2 className="mt-10 font-mono text-[11px] uppercase tracking-[0.16em]">Corners</h2>
+      {cornersFailed ? (
+        <p className="mt-4 font-sans text-sm">The list could not be read.</p>
+      ) : corners.length === 0 ? (
+        <p className="mt-4 font-sans text-sm">No one has sent a corner yet.</p>
+      ) : (
+        <ul className="mt-4 max-w-xl">
+          {corners.map((row) => (
+            <li key={`${row.email}-${row.url}-${row.at}`} className="border-t border-ink py-3">
+              <p className="font-mono text-[11px] uppercase tracking-[0.14em]">{row.name}</p>
+              <p className="mt-1 font-sans text-sm leading-relaxed">{row.line}</p>
+              <a
+                href={row.url}
+                target="_blank"
+                rel="noreferrer"
+                className="ink-link mt-1 inline-block font-sans text-sm"
+              >
+                {row.url}
+              </a>
               <p className="mt-1 font-sans text-sm">{row.email}</p>
               <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-ink/55">
                 {when(row.at)}
