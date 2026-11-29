@@ -3,6 +3,7 @@
 import Image, { type StaticImageData } from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
 import aPen from "@/public/process/a-pen.jpg";
+import coloredPencils from "@/public/process/colored-pencils.jpg";
 import gPen from "@/public/process/g-pen.jpg";
 import graphite from "@/public/process/graphite.jpg";
 import markers from "@/public/process/markers.jpg";
@@ -39,6 +40,10 @@ const pictures: Record<string, Frame> = {
     image: aPen,
     alt: "The same figure inked with an A-pen, the finer nib and a jar of Deleter Black 4 beside the sheet.",
     label: "A-pen",
+  },
+  "colored-pencils": {
+    image: coloredPencils,
+    alt: "The same figure worked in colored pencil over the marker, with Prismacolor, Cezanne, Dragon, and Junesix pencils above the sheet.",
   },
 };
 

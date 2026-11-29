@@ -36,7 +36,12 @@ export const processPage = {
           note: "Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4).",
           images: ["g-pen", "a-pen"],
         },
-        { name: "Colored pencils", detail: "Wax-based Prismacolor and watercolor pencils" },
+        {
+          name: "Colored pencils",
+          detail: "Wax-based Prismacolor and watercolor pencils",
+          note: "Prismacolor Premier. Wax-based.\nCezanne. Wax-based.\nDragon.\nJunesix. Watercolor pencils.",
+          image: "colored-pencils",
+        },
         { name: "Watercolor", detail: "Washes, accents, and highlights" },
         { name: "Paint markers", detail: "POSCA" },
         { name: "Additional media", detail: "Acrylics and other materials as the piece calls for them" },
