@@ -30,7 +30,12 @@ export const processPage = {
           note: "Alcohol markers. Artify Y423, R503, G406. Ohuhu YR107.\nWater-based markers, all Tombow. 173, 925, 055, 245, 985, 133, 803.",
           image: "markers",
         },
-        { name: "Dip pens", detail: "G-pen and A-pen with Deleter inks" },
+        {
+          name: "Dip pens",
+          detail: "G-pen and A-pen with Deleter inks",
+          note: "Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4).",
+          images: ["g-pen", "a-pen"],
+        },
         { name: "Colored pencils", detail: "Wax-based Prismacolor and watercolor pencils" },
         { name: "Watercolor", detail: "Washes, accents, and highlights" },
         { name: "Paint markers", detail: "POSCA" },
