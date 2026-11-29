@@ -45,6 +45,8 @@ import pleaseAdjustYourSet from "@/public/art/please-adjust-your-set.jpg";
 import pleaseAdjustYourSetSwatch from "@/public/art/please-adjust-your-set-swatch.png";
 import betweenTheCards from "@/public/art/between-the-cards.jpg";
 import betweenTheCardsSwatch from "@/public/art/between-the-cards-swatch.png";
+import adjustmentsArePossible from "@/public/art/adjustments-are-possible.jpg";
+import adjustmentsArePossibleSwatch from "@/public/art/adjustments-are-possible-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -68,6 +70,7 @@ import gonnaPoutAboutItPreview from "@/public/art/gallery/gonna-pout-about-it.jp
 import justCutToTheCheesePreview from "@/public/art/gallery/just-cut-to-the-cheese.jpg";
 import pleaseAdjustYourSetPreview from "@/public/art/gallery/please-adjust-your-set.jpg";
 import betweenTheCardsPreview from "@/public/art/gallery/between-the-cards.jpg";
+import adjustmentsArePossiblePreview from "@/public/art/gallery/adjustments-are-possible.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -455,5 +458,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.35 × 17.16 in",
     picture: pictureFor(betweenTheCardsSwatch),
+  },
+  {
+    id: "adjustments-are-possible",
+    slug: "adjustments-are-possible",
+    title: "Adjustments are Possible",
+    year: 2026,
+    image: adjustmentsArePossible,
+    thumbnail: adjustmentsArePossiblePreview,
+    imageWidth: adjustmentsArePossible.width,
+    imageHeight: adjustmentsArePossible.height,
+    altText:
+      "A green-skinned figure with brown hair in a bun, pointed ears, and square glasses reaches toward the viewer in an orange sleeveless top, pink nails, and a studded collar, with windows for dress, color, body, and legs around them and a green panel behind.",
+    displayOrder: 24,
+    medium,
+    dimensions: "12.47 × 16.76 in",
+    picture: pictureFor(adjustmentsArePossibleSwatch),
   },
 ];

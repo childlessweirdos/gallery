@@ -34,6 +34,7 @@ export const collections: Collection[] = [
       "ground-ball",
       "its-a-limited-edition",
       "same-sorta",
+      "adjustments-are-possible",
     ],
   },
   {
