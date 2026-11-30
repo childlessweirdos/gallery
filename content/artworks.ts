@@ -47,6 +47,8 @@ import betweenTheCards from "@/public/art/between-the-cards.jpg";
 import betweenTheCardsSwatch from "@/public/art/between-the-cards-swatch.png";
 import adjustmentsArePossible from "@/public/art/adjustments-are-possible.jpg";
 import adjustmentsArePossibleSwatch from "@/public/art/adjustments-are-possible-swatch.png";
+import iDidntAnticipateFingerPistols from "@/public/art/i-didnt-anticipate-finger-pistols.jpg";
+import iDidntAnticipateFingerPistolsSwatch from "@/public/art/i-didnt-anticipate-finger-pistols-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -71,6 +73,7 @@ import justCutToTheCheesePreview from "@/public/art/gallery/just-cut-to-the-chee
 import pleaseAdjustYourSetPreview from "@/public/art/gallery/please-adjust-your-set.jpg";
 import betweenTheCardsPreview from "@/public/art/gallery/between-the-cards.jpg";
 import adjustmentsArePossiblePreview from "@/public/art/gallery/adjustments-are-possible.jpg";
+import iDidntAnticipateFingerPistolsPreview from "@/public/art/gallery/i-didnt-anticipate-finger-pistols.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -474,5 +477,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.47 × 16.76 in",
     picture: pictureFor(adjustmentsArePossibleSwatch),
+  },
+  {
+    id: "i-didnt-anticipate-finger-pistols",
+    slug: "i-didnt-anticipate-finger-pistols",
+    title: "I Didn't Anticipate Finger Pistols",
+    year: 2026,
+    image: iDidntAnticipateFingerPistols,
+    thumbnail: iDidntAnticipateFingerPistolsPreview,
+    imageWidth: iDidntAnticipateFingerPistols.width,
+    imageHeight: iDidntAnticipateFingerPistols.height,
+    altText:
+      "A figure with short curly gray hair and square glasses stands barefoot in a gold halter and a magenta skirt with a high slit, finger pistols raised and a holster at the hip, beside a seated figure in a red dress and fur stole holding a cocktail, against an orange disc and a dark green panel.",
+    displayOrder: 25,
+    medium,
+    dimensions: "12 × 15.54 in",
+    picture: pictureFor(iDidntAnticipateFingerPistolsSwatch),
   },
 ];

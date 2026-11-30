@@ -30,7 +30,11 @@ export function ArtworkDetail({
           />
         </div>
         <div className="order-1 lg:order-2">
-          <h1 className="font-display text-5xl leading-[0.9] tracking-[-0.03em]">
+          <h1
+            className={`text-balance font-display text-5xl leading-[0.9] tracking-[-0.03em] ${
+              artwork.title.length > 28 ? "lg:text-[2.35rem]" : ""
+            }`}
+          >
             {artwork.title}
           </h1>
           <dl className="mt-6 space-y-3 font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em]">
@@ -97,14 +101,16 @@ export function ArtworkDetail({
           </div>
         </div>
       </div>
-      <nav className="mt-5 flex items-baseline justify-between gap-6 border-t border-ink pt-3 font-mono text-[11px] uppercase tracking-[0.16em]">
+      <nav className="mt-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-t border-ink pt-3 font-mono text-[11px] uppercase tracking-[0.16em]">
         {previous ? (
-          <Link href={`/work/${previous.slug}`}>Previous · {previous.title}</Link>
+          <Link href={`/work/${previous.slug}`} className="max-w-full min-w-0">
+            Previous · {previous.title}
+          </Link>
         ) : (
           <span />
         )}
         {next ? (
-          <Link href={`/work/${next.slug}`} className="text-right">
+          <Link href={`/work/${next.slug}`} className="max-w-full min-w-0 text-right">
             Next · {next.title}
           </Link>
         ) : (

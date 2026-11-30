@@ -95,8 +95,8 @@ export function HomeLead({ artworks }: { artworks: Artwork[] }) {
               })}
             </div>
           </Frame>
-          <figcaption className="plate-in mt-3 flex items-baseline justify-end gap-3 font-mono text-[11px] uppercase tracking-[0.16em]">
-            <span className="ink-link">{current.title}</span>
+          <figcaption className="plate-in mt-3 flex flex-wrap items-baseline justify-end gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-[0.16em]">
+            <span className="ink-link max-w-full text-right">{current.title}</span>
             <span className="text-ink/55">{current.year}</span>
           </figcaption>
         </Link>

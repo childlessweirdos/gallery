@@ -24,7 +24,7 @@ function PiecePlate({ artwork }: { artwork: Artwork }) {
   const collectionLabel = collections.length === 1 ? "Collection" : "Collections";
   return (
     <>
-      <h1 className="font-display text-4xl leading-[0.92] tracking-[-0.03em] md:min-h-[1.84em] md:text-[clamp(2.75rem,4.2vh,4.5rem)] md:landscape:text-[clamp(2.4rem,4.6vh,3.6rem)]">
+      <h1 className="text-balance font-display text-4xl leading-[0.92] tracking-[-0.03em] md:min-h-[1.84em] md:text-[clamp(2.75rem,4.2vh,4.5rem)] md:landscape:text-[clamp(2.4rem,4.6vh,3.6rem)]">
         {artwork.title}
       </h1>
       <dl className="mt-4 grid grid-cols-1 gap-3 font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] md:grid-cols-3 md:gap-4">
@@ -325,7 +325,7 @@ export function Kiosk({ artworks }: { artworks: Artwork[] }) {
                       />
                     </span>
                   </span>
-                  <span className="mt-3 block min-h-[2.1em] font-display text-xl leading-[1.05] tracking-[-0.03em]">
+                  <span className="mt-3 block min-h-[2.1em] text-balance font-display text-xl leading-[1.05] tracking-[-0.03em]">
                     {artwork.title}
                   </span>
                   <span className="mt-1 block font-mono text-[10px] uppercase tracking-[0.14em] text-ink/55">
