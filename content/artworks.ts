@@ -49,6 +49,8 @@ import adjustmentsArePossible from "@/public/art/adjustments-are-possible.jpg";
 import adjustmentsArePossibleSwatch from "@/public/art/adjustments-are-possible-swatch.png";
 import iDidntAnticipateFingerPistols from "@/public/art/i-didnt-anticipate-finger-pistols.jpg";
 import iDidntAnticipateFingerPistolsSwatch from "@/public/art/i-didnt-anticipate-finger-pistols-swatch.png";
+import bothDirectionsBlowYourMind from "@/public/art/both-directions-blow-your-mind.jpg";
+import bothDirectionsBlowYourMindSwatch from "@/public/art/both-directions-blow-your-mind-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -74,6 +76,7 @@ import pleaseAdjustYourSetPreview from "@/public/art/gallery/please-adjust-your-
 import betweenTheCardsPreview from "@/public/art/gallery/between-the-cards.jpg";
 import adjustmentsArePossiblePreview from "@/public/art/gallery/adjustments-are-possible.jpg";
 import iDidntAnticipateFingerPistolsPreview from "@/public/art/gallery/i-didnt-anticipate-finger-pistols.jpg";
+import bothDirectionsBlowYourMindPreview from "@/public/art/gallery/both-directions-blow-your-mind.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -493,5 +496,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12 × 15.54 in",
     picture: pictureFor(iDidntAnticipateFingerPistolsSwatch),
+  },
+  {
+    id: "both-directions-blow-your-mind",
+    slug: "both-directions-blow-your-mind",
+    title: "Both Directions, Blow Your Mind",
+    year: 2026,
+    image: bothDirectionsBlowYourMind,
+    thumbnail: bothDirectionsBlowYourMindPreview,
+    imageWidth: bothDirectionsBlowYourMind.width,
+    imageHeight: bothDirectionsBlowYourMind.height,
+    altText:
+      "A figure with short curly gray hair, a white streak, and pink-framed glasses stands barefoot in a wide stance, both index fingers at their temples, in a teal off-the-shoulder dress, a green pendant, and slouchy leg warmers that shift from orange to pink, against an orange band.",
+    displayOrder: 26,
+    medium,
+    dimensions: "12.42 × 14.97 in",
+    picture: pictureFor(bothDirectionsBlowYourMindSwatch),
   },
 ];

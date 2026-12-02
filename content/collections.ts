@@ -75,6 +75,7 @@ export const collections: Collection[] = [
       "please-adjust-your-set",
       "between-the-cards",
       "i-didnt-anticipate-finger-pistols",
+      "both-directions-blow-your-mind",
     ],
   },
   {
