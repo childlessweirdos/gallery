@@ -15,14 +15,14 @@ export function SiteHeader() {
   const onContact = pathname.startsWith("/contact");
 
   return (
-    <header className="px-5 pt-5 md:px-10">
+    <header className={`px-5 md:px-10 ${onWeirdos ? "pt-3" : "pt-5"}`}>
       <div className="mx-auto max-w-6xl">
         <div className="flex items-baseline justify-between font-mono text-[10px] uppercase tracking-[0.22em]">
           <span>{site.city}</span>
           <span>{site.issue}</span>
         </div>
-        <InkMark className="mt-2 w-16" />
-        <div className="py-4 xl:flex xl:items-baseline xl:justify-between xl:gap-x-5">
+        <InkMark className={onWeirdos ? "mt-1 w-12" : "mt-2 w-16"} />
+        <div className={`${onWeirdos ? "py-2" : "py-4"} xl:flex xl:items-baseline xl:justify-between xl:gap-x-5`}>
           <Link
             href="/"
             className="whitespace-nowrap font-display text-xl leading-none tracking-[-0.03em]"

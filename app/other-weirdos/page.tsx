@@ -57,18 +57,20 @@ export default function OtherWeirdosPage() {
   });
 
   return (
-    <article className="mx-auto w-full max-w-6xl py-10">
-      <h1 className="font-display text-5xl leading-[0.9] tracking-[-0.03em]">Other Weirdos</h1>
-      <p className="mt-6 max-w-xl font-sans text-sm leading-relaxed">
-        Links to other artists, illustrators, makers, and creative weirdos.{" "}
-        <a href="#interest" className="ink-link">
-          Want a link? A feature?
-        </a>
-      </p>
+    <article className="mx-auto w-full max-w-6xl pt-3 pb-10">
+      <div className="flex flex-col gap-2 lg:flex-row lg:items-baseline lg:justify-between lg:gap-10">
+        <h1 className="font-display text-4xl leading-none tracking-[-0.03em]">Other Weirdos</h1>
+        <p className="max-w-md font-sans text-sm leading-relaxed lg:text-right">
+          Links to other artists, illustrators, makers, and creative weirdos.{" "}
+          <a href="#interest" className="ink-link">
+            Want a link? A feature?
+          </a>
+        </p>
+      </div>
       {people.length ? (
-        <ul className="mt-12">
+        <ul className="mt-4">
           {people.map((person) => (
-            <li key={person.url} className="border-t border-ink py-8 lg:py-10">
+            <li key={person.url} className="border-t border-ink pt-4 pb-8 lg:pt-5">
               {person.banner && !person.pieces.length ? (
                 <a href={person.url} target="_blank" rel="noreferrer" className="mb-4 block max-w-2xl">
                   <img src={person.banner} alt={person.name} className="w-full border border-ink object-cover" />
@@ -93,11 +95,11 @@ export default function OtherWeirdosPage() {
                 >
                   {person.name}
                 </p>
-                <p className="mt-3 max-w-xl font-sans text-sm leading-relaxed">{person.line}</p>
+                <p className="mt-2 max-w-xl font-sans text-sm leading-relaxed">{person.line}</p>
               </div>
               {person.pieces.length ? (
                 <>
-                  <div className="mt-8 grid gap-10 lg:hidden">
+                  <div className="mt-4 grid gap-10 lg:hidden">
                     {person.pieces.map((piece) => (
                       <figure key={piece.url}>
                         <figcaption className="font-mono text-[11px] uppercase tracking-[0.16em]">
@@ -121,7 +123,7 @@ export default function OtherWeirdosPage() {
                       </figure>
                     ))}
                   </div>
-                  <div className="mt-10 hidden lg:grid lg:grid-cols-2 lg:gap-8">
+                  <div className="mt-4 hidden lg:grid lg:grid-cols-2 lg:gap-8">
                     {person.pieces.map((piece) => (
                       <figure key={piece.url}>
                         <figcaption className="font-mono text-[11px] uppercase tracking-[0.16em]">
