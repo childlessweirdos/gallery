@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Frame } from "@/components/Frame";
+import { GalleryViewSwitch } from "@/components/GalleryViewSwitch";
 import type { Collection } from "@/lib/collections";
 import type { Artwork } from "@/lib/types";
 
@@ -115,12 +116,17 @@ export function CollectionBoard({
 }) {
   return (
     <div className="mx-auto w-full max-w-6xl pb-4">
-      <h1 className="font-display text-5xl leading-[0.9] tracking-[-0.03em]">
-        Gallery
-      </h1>
-      <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.16em]">
-        {countLine(collections.length)}
-      </p>
+      <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+        <div>
+          <h1 className="font-display text-5xl leading-[0.9] tracking-[-0.03em]">
+            Gallery
+          </h1>
+          <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.16em]">
+            {countLine(collections.length)}
+          </p>
+        </div>
+        <GalleryViewSwitch mode="gallery" />
+      </div>
       <ul className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 xl:grid-cols-3">
         {collections.map(({ collection, artworks }, index) => (
           <CollectionCard

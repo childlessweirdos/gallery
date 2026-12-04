@@ -1,8 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { GalleryViewSwitch } from "@/components/GalleryViewSwitch";
 import { site } from "@/content/site";
 import { getArtworkCollections, getCollections } from "@/lib/collections";
 import type { Artwork } from "@/lib/types";
@@ -210,9 +210,12 @@ export function Kiosk({ artworks }: { artworks: Artwork[] }) {
         setPaused((held) => !held);
       }}
     >
-      <div className="flex shrink-0 items-baseline justify-between gap-4 px-5 pt-4 font-mono text-[11px] uppercase tracking-[0.16em] sm:px-8 sm:pt-5">
-        <span>{site.city}</span>
-        <span className="text-ink/55">{site.issue}</span>
+      <div className="flex shrink-0 flex-wrap items-baseline justify-between gap-x-4 gap-y-3 px-5 pt-4 font-mono text-[11px] uppercase tracking-[0.16em] sm:px-8 sm:pt-5">
+        <span className="flex items-baseline gap-4">
+          <span>{site.city}</span>
+          <span className="text-ink/55">{site.issue}</span>
+        </span>
+        <GalleryViewSwitch mode="kiosk" />
         <span className="flex items-baseline gap-3">
           <span className="flex items-baseline gap-3" data-kiosk-settings>
           <button
@@ -291,12 +294,6 @@ export function Kiosk({ artworks }: { artworks: Artwork[] }) {
               </label>
             );
           })}
-          <Link
-            href="/"
-            className="ink-link ml-auto font-mono text-[10px] uppercase tracking-[0.16em]"
-          >
-            Back to the site
-          </Link>
         </div>
       ) : null}
 

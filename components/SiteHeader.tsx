@@ -8,11 +8,9 @@ import { site } from "@/content/site";
 export function SiteHeader() {
   const pathname = usePathname();
   const onWork = pathname.startsWith("/work");
+  const onProfile = pathname.startsWith("/profile");
   const onProcess = pathname.startsWith("/process");
   const onWeirdos = pathname.startsWith("/other-weirdos");
-  const onKiosk = pathname === "/kiosk";
-  const onComics = pathname.startsWith("/comics");
-  const onContact = pathname.startsWith("/contact");
 
   return (
     <header className={`px-5 md:px-10 ${onWeirdos ? "pt-3" : "pt-5"}`}>
@@ -45,6 +43,13 @@ export function SiteHeader() {
               Gallery
             </Link>
             <Link
+              href="/profile"
+              aria-current={onProfile ? "page" : undefined}
+              className="ink-link whitespace-nowrap pb-1"
+            >
+              Profile
+            </Link>
+            <Link
               href="/process"
               aria-current={onProcess ? "page" : undefined}
               className="ink-link whitespace-nowrap pb-1"
@@ -57,27 +62,6 @@ export function SiteHeader() {
               className="ink-link whitespace-nowrap pb-1"
             >
               Other Weirdos
-            </Link>
-            <Link
-              href="/kiosk"
-              aria-current={onKiosk ? "page" : undefined}
-              className="ink-link whitespace-nowrap pb-1"
-            >
-              Kiosk
-            </Link>
-            <Link
-              href="/comics"
-              aria-current={onComics ? "page" : undefined}
-              className="ink-link whitespace-nowrap pb-1"
-            >
-              Comics
-            </Link>
-            <Link
-              href="/contact"
-              aria-current={onContact ? "page" : undefined}
-              className="ink-link whitespace-nowrap pb-1"
-            >
-              Contact
             </Link>
           </nav>
         </div>
