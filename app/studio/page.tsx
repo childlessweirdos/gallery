@@ -106,11 +106,11 @@ async function StudioList() {
           ))}
         </ul>
       )}
-      <h2 className="mt-10 font-mono text-[11px] uppercase tracking-[0.16em]">Corners</h2>
+      <h2 className="mt-10 font-mono text-[11px] uppercase tracking-[0.16em]">Submissions</h2>
       {cornersFailed ? (
         <p className="mt-4 font-sans text-sm">The list could not be read.</p>
       ) : corners.length === 0 ? (
-        <p className="mt-4 font-sans text-sm">No one has sent a corner yet.</p>
+        <p className="mt-4 font-sans text-sm">No one has sent a link yet.</p>
       ) : (
         <ul className="mt-4 max-w-xl">
           {corners.map((row) => (
