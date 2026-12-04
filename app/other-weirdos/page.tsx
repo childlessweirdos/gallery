@@ -74,21 +74,26 @@ export default function OtherWeirdosPage() {
                   <img src={person.banner} alt={person.name} className="w-full border border-ink object-cover" />
                 </a>
               ) : null}
-              <div className="lg:flex lg:items-end lg:justify-between lg:gap-12">
-                <p className="font-display text-4xl leading-none tracking-[-0.03em] lg:text-6xl">
+              <div>
+                {person.pieces.length ? (
+                  <div className="flex items-baseline justify-between gap-6">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.16em]">Featured artist</p>
+                    <a
+                      href={person.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="ink-link hidden font-mono text-[11px] uppercase tracking-[0.16em] lg:inline-block"
+                    >
+                      {linkLabel(person.url)}
+                    </a>
+                  </div>
+                ) : null}
+                <p
+                  className={`font-display text-4xl leading-none tracking-[-0.03em] lg:text-6xl ${person.pieces.length ? "mt-2" : ""}`}
+                >
                   {person.name}
                 </p>
-                <div className="mt-3 max-w-xl lg:mt-0 lg:max-w-sm lg:text-right">
-                  <p className="font-sans text-sm leading-relaxed">{person.line}</p>
-                  <a
-                    href={person.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="ink-link mt-4 hidden font-mono text-[11px] uppercase tracking-[0.16em] lg:inline-block"
-                  >
-                    {linkLabel(person.url)}
-                  </a>
-                </div>
+                <p className="mt-3 max-w-xl font-sans text-sm leading-relaxed">{person.line}</p>
               </div>
               {person.pieces.length ? (
                 <>
@@ -155,7 +160,7 @@ export default function OtherWeirdosPage() {
                 href={person.url}
                 target="_blank"
                 rel="noreferrer"
-                className="ink-link mt-8 inline-block font-mono text-[11px] uppercase tracking-[0.16em] lg:hidden"
+                className={`ink-link mt-8 inline-block font-mono text-[11px] uppercase tracking-[0.16em] ${person.pieces.length ? "lg:hidden" : ""}`}
               >
                 {linkLabel(person.url)}
               </a>
