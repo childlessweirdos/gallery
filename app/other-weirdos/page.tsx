@@ -66,53 +66,96 @@ export default function OtherWeirdosPage() {
         </a>
       </p>
       {people.length ? (
-        <ul className="mt-12 max-w-2xl">
+        <ul className="mt-12">
           {people.map((person) => (
-            <li key={person.url} className="border-t border-ink py-8">
+            <li key={person.url} className="border-t border-ink py-8 lg:py-10">
               {person.banner && !person.pieces.length ? (
-                <a href={person.url} target="_blank" rel="noreferrer" className="mb-4 block">
+                <a href={person.url} target="_blank" rel="noreferrer" className="mb-4 block max-w-2xl">
                   <img src={person.banner} alt={person.name} className="w-full border border-ink object-cover" />
                 </a>
               ) : null}
-              <p className="font-display text-4xl leading-none tracking-[-0.03em]">{person.name}</p>
-              <p className="mt-3 max-w-xl font-sans text-sm leading-relaxed">{person.line}</p>
-              {person.pieces.length ? (
-                <div className="mt-8 space-y-10">
-                  {person.pieces.map((piece) => (
-                    <figure key={piece.url}>
-                      <figcaption className="font-mono text-[11px] uppercase tracking-[0.16em]">
-                        <a href={piece.url} target="_blank" rel="noreferrer" className="ink-link">
-                          {piece.title}
-                        </a>
-                      </figcaption>
-                      <div className={piece.images.length > 1 ? "mt-3 grid gap-3 sm:grid-cols-2" : "mt-3"}>
-                        {piece.images.map((image, index) => (
-                          <a
-                            key={image.file}
-                            href={piece.url}
-                            target="_blank"
-                            rel="noreferrer"
-                            className={piece.images.length > 1 && index === 0 ? "block sm:col-span-2" : "block"}
-                          >
-                            <img
-                              src={image.file}
-                              alt={image.alt}
-                              width={image.width}
-                              height={image.height}
-                              className="w-full border border-ink"
-                            />
-                          </a>
-                        ))}
-                      </div>
-                    </figure>
-                  ))}
+              <div className="lg:flex lg:items-end lg:justify-between lg:gap-12">
+                <p className="font-display text-4xl leading-none tracking-[-0.03em] lg:text-6xl">
+                  {person.name}
+                </p>
+                <div className="mt-3 max-w-xl lg:mt-0 lg:max-w-sm lg:text-right">
+                  <p className="font-sans text-sm leading-relaxed">{person.line}</p>
+                  <a
+                    href={person.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="ink-link mt-4 hidden font-mono text-[11px] uppercase tracking-[0.16em] lg:inline-block"
+                  >
+                    {linkLabel(person.url)}
+                  </a>
                 </div>
+              </div>
+              {person.pieces.length ? (
+                <>
+                  <div className="mt-8 grid gap-10 lg:hidden">
+                    {person.pieces.map((piece) => (
+                      <figure key={piece.url}>
+                        <figcaption className="font-mono text-[11px] uppercase tracking-[0.16em]">
+                          <a href={piece.url} target="_blank" rel="noreferrer" className="ink-link">
+                            {piece.title}
+                          </a>
+                        </figcaption>
+                        <div className="mt-3 grid gap-3">
+                          {piece.images.map((image) => (
+                            <a key={image.file} href={piece.url} target="_blank" rel="noreferrer" className="block">
+                              <img
+                                src={image.file}
+                                alt={image.alt}
+                                width={image.width}
+                                height={image.height}
+                                className="w-full border border-ink"
+                              />
+                            </a>
+                          ))}
+                        </div>
+                      </figure>
+                    ))}
+                  </div>
+                  <div className="mt-10 hidden lg:grid lg:grid-cols-2 lg:gap-8">
+                    {person.pieces.map((piece) => (
+                      <figure key={piece.url}>
+                        <figcaption className="font-mono text-[11px] uppercase tracking-[0.16em]">
+                          <a href={piece.url} target="_blank" rel="noreferrer" className="ink-link">
+                            {piece.title}
+                          </a>
+                        </figcaption>
+                        <a href={piece.url} target="_blank" rel="noreferrer" className="mt-3 block">
+                          <img
+                            src={piece.images[0].file}
+                            alt={piece.images[0].alt}
+                            width={piece.images[0].width}
+                            height={piece.images[0].height}
+                            className="w-full border border-ink"
+                          />
+                        </a>
+                      </figure>
+                    ))}
+                    {person.pieces.flatMap((piece) =>
+                      piece.images.slice(1).map((image) => (
+                        <a key={image.file} href={piece.url} target="_blank" rel="noreferrer" className="block">
+                          <img
+                            src={image.file}
+                            alt={image.alt}
+                            width={image.width}
+                            height={image.height}
+                            className="w-full border border-ink"
+                          />
+                        </a>
+                      )),
+                    )}
+                  </div>
+                </>
               ) : null}
               <a
                 href={person.url}
                 target="_blank"
                 rel="noreferrer"
-                className="ink-link mt-8 inline-block font-mono text-[11px] uppercase tracking-[0.16em]"
+                className="ink-link mt-8 inline-block font-mono text-[11px] uppercase tracking-[0.16em] lg:hidden"
               >
                 {linkLabel(person.url)}
               </a>
