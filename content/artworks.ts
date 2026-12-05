@@ -51,6 +51,8 @@ import iDidntAnticipateFingerPistols from "@/public/art/i-didnt-anticipate-finge
 import iDidntAnticipateFingerPistolsSwatch from "@/public/art/i-didnt-anticipate-finger-pistols-swatch.png";
 import bothDirectionsBlowYourMind from "@/public/art/both-directions-blow-your-mind.jpg";
 import bothDirectionsBlowYourMindSwatch from "@/public/art/both-directions-blow-your-mind-swatch.png";
+import presenceUnderTheTree from "@/public/art/presence-under-the-tree.jpg";
+import presenceUnderTheTreeSwatch from "@/public/art/presence-under-the-tree-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -77,6 +79,7 @@ import betweenTheCardsPreview from "@/public/art/gallery/between-the-cards.jpg";
 import adjustmentsArePossiblePreview from "@/public/art/gallery/adjustments-are-possible.jpg";
 import iDidntAnticipateFingerPistolsPreview from "@/public/art/gallery/i-didnt-anticipate-finger-pistols.jpg";
 import bothDirectionsBlowYourMindPreview from "@/public/art/gallery/both-directions-blow-your-mind.jpg";
+import presenceUnderTheTreePreview from "@/public/art/gallery/presence-under-the-tree.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -512,5 +515,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.42 × 14.97 in",
     picture: pictureFor(bothDirectionsBlowYourMindSwatch),
+  },
+  {
+    id: "presence-under-the-tree",
+    slug: "presence-under-the-tree",
+    title: "Presence Under the Tree",
+    year: 2026,
+    image: presenceUnderTheTree,
+    thumbnail: presenceUnderTheTreePreview,
+    imageWidth: presenceUnderTheTree.width,
+    imageHeight: presenceUnderTheTree.height,
+    altText:
+      "A figure in a short red Santa dress with white fur trim, a black belt, and a floppy Santa hat stands barefoot in an open blue gift box, holding the hem of the skirt, against a green Christmas-tree shape hung with red, teal, gold, and cream ornaments.",
+    displayOrder: 27,
+    medium,
+    dimensions: "12.78 × 17.6 in",
+    picture: pictureFor(presenceUnderTheTreeSwatch),
   },
 ];
