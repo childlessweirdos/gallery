@@ -26,7 +26,7 @@ export type Weirdo = {
 export const weirdos: Weirdo[] = [
   {
     name: "Hosiery Illustration",
-    line: "Original characters, drawn through the clothes they wear. The look starts at the feet.",
+    line: "Drawn through the clothes they wear. The look starts at the feet. Some illustrations are fan art, including the girl with the cat ears, and others are original characters.",
     url: "https://www.instagram.com/stockinghunter01/",
     pieces: [
       {
