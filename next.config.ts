@@ -17,6 +17,16 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.childlessweirdos.com" }],
+        destination: "https://childlessweirdos.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

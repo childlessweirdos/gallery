@@ -33,7 +33,7 @@ function PiecePlate({ artwork }: { artwork: Artwork }) {
           <dd className="mt-1">{artwork.year}</dd>
         </div>
         <div>
-          <dt className="text-ink/55">Sheet</dt>
+          <dt className="text-ink/55">Photograph</dt>
           <dd className="mt-1 normal-case tracking-normal md:min-h-[2.6em]">{artwork.dimensions ?? "—"}</dd>
         </div>
         <div>

@@ -65,8 +65,8 @@ export function PrintInterest({
       <p className="font-mono text-[11px] uppercase tracking-[0.14em]">Print</p>
       <p className="mt-2 max-w-[46ch] font-sans text-sm leading-relaxed">
         {choices
-          ? "A print is not offered. Leave an address and the drawing you want to hear about, should one ever be made."
-          : "A print of this drawing is not offered. Leave an address if you want to be told, should one ever be made."}
+          ? "Prints are not available yet. Leave an address and the drawing you want to hear about, if one is produced."
+          : "A print of this drawing is not available yet. Leave an address to be told if one is produced."}
       </p>
       <div className="mt-3 flex flex-wrap items-center gap-2">
         {choices ? (

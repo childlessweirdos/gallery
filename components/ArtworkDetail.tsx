@@ -58,7 +58,7 @@ export function ArtworkDetail({
             ) : null}
             {artwork.dimensions ? (
               <div>
-                <dt className="text-ink/55">Sheet</dt>
+                <dt className="text-ink/55">Photograph</dt>
                 <dd className="normal-case tracking-normal">{artwork.dimensions}</dd>
               </div>
             ) : null}

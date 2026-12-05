@@ -23,6 +23,10 @@ export function CollectionGallery({
           <Link href="/work" className="ink-link">
             Gallery
           </Link>
+          <span className="text-ink/55"> · </span>
+          <Link href="/work/latest" className="ink-link">
+            Newest
+          </Link>
         </p>
         <h1 className="mt-4 font-display text-5xl leading-[0.9] tracking-[-0.03em]">
           {collection.title}
