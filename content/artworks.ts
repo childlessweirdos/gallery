@@ -53,6 +53,8 @@ import bothDirectionsBlowYourMind from "@/public/art/both-directions-blow-your-m
 import bothDirectionsBlowYourMindSwatch from "@/public/art/both-directions-blow-your-mind-swatch.png";
 import presenceUnderTheTree from "@/public/art/presence-under-the-tree.jpg";
 import presenceUnderTheTreeSwatch from "@/public/art/presence-under-the-tree-swatch.png";
+import aKingOfSorts from "@/public/art/a-king-of-sorts.jpg";
+import aKingOfSortsSwatch from "@/public/art/a-king-of-sorts-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -80,6 +82,7 @@ import adjustmentsArePossiblePreview from "@/public/art/gallery/adjustments-are-
 import iDidntAnticipateFingerPistolsPreview from "@/public/art/gallery/i-didnt-anticipate-finger-pistols.jpg";
 import bothDirectionsBlowYourMindPreview from "@/public/art/gallery/both-directions-blow-your-mind.jpg";
 import presenceUnderTheTreePreview from "@/public/art/gallery/presence-under-the-tree.jpg";
+import aKingOfSortsPreview from "@/public/art/gallery/a-king-of-sorts.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -531,5 +534,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.78 × 17.6 in",
     picture: pictureFor(presenceUnderTheTreeSwatch),
+  },
+  {
+    id: "a-king-of-sorts",
+    slug: "a-king-of-sorts",
+    title: "A King of Sorts",
+    year: 2026,
+    image: aKingOfSorts,
+    thumbnail: aKingOfSortsPreview,
+    imageWidth: aKingOfSorts.width,
+    imageHeight: aKingOfSorts.height,
+    altText:
+      "A figure with short brown hair, green eyes, and a row of green stars on one shoulder sits barefoot in a torn green sweater marked with an orange crown, a brown skirt, and gold lightning-bolt earrings, against a hot-pink panel, with two mice at the upper left.",
+    displayOrder: 28,
+    medium,
+    dimensions: "12.75 × 17.52 in",
+    picture: pictureFor(aKingOfSortsSwatch),
   },
 ];
