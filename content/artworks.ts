@@ -55,6 +55,8 @@ import presenceUnderTheTree from "@/public/art/presence-under-the-tree.jpg";
 import presenceUnderTheTreeSwatch from "@/public/art/presence-under-the-tree-swatch.png";
 import aKingOfSorts from "@/public/art/a-king-of-sorts.jpg";
 import aKingOfSortsSwatch from "@/public/art/a-king-of-sorts-swatch.png";
+import signSaysOpen from "@/public/art/sign-says-open.jpg";
+import signSaysOpenSwatch from "@/public/art/sign-says-open-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -83,6 +85,7 @@ import iDidntAnticipateFingerPistolsPreview from "@/public/art/gallery/i-didnt-a
 import bothDirectionsBlowYourMindPreview from "@/public/art/gallery/both-directions-blow-your-mind.jpg";
 import presenceUnderTheTreePreview from "@/public/art/gallery/presence-under-the-tree.jpg";
 import aKingOfSortsPreview from "@/public/art/gallery/a-king-of-sorts.jpg";
+import signSaysOpenPreview from "@/public/art/gallery/sign-says-open.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -550,5 +553,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.75 × 17.52 in",
     picture: pictureFor(aKingOfSortsSwatch),
+  },
+  {
+    id: "sign-says-open",
+    slug: "sign-says-open",
+    title: "Sign Says Open",
+    year: 2026,
+    image: signSaysOpen,
+    thumbnail: signSaysOpenPreview,
+    imageWidth: signSaysOpen.width,
+    imageHeight: signSaysOpen.height,
+    altText:
+      "A figure with short curly gray-green hair and rectangular glasses sits barefoot in a yellow sleeveless turtleneck and gray shorts, a long brown stick across their lap, in front of a gray doorway marked 1615 A with a teal curtain and a magenta panel. A neon sign above the door reads Massage Open.",
+    displayOrder: 29,
+    medium,
+    dimensions: "13.38 × 17.84 in",
+    picture: pictureFor(signSaysOpenSwatch),
   },
 ];

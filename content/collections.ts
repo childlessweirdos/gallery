@@ -78,6 +78,7 @@ export const collections: Collection[] = [
       "both-directions-blow-your-mind",
       "presence-under-the-tree",
       "a-king-of-sorts",
+      "sign-says-open",
     ],
   },
   {
