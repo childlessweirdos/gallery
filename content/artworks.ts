@@ -57,6 +57,8 @@ import aKingOfSorts from "@/public/art/a-king-of-sorts.jpg";
 import aKingOfSortsSwatch from "@/public/art/a-king-of-sorts-swatch.png";
 import signSaysOpen from "@/public/art/sign-says-open.jpg";
 import signSaysOpenSwatch from "@/public/art/sign-says-open-swatch.png";
+import encroachingWinter from "@/public/art/encroaching-winter.jpg";
+import encroachingWinterSwatch from "@/public/art/encroaching-winter-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -86,6 +88,7 @@ import bothDirectionsBlowYourMindPreview from "@/public/art/gallery/both-directi
 import presenceUnderTheTreePreview from "@/public/art/gallery/presence-under-the-tree.jpg";
 import aKingOfSortsPreview from "@/public/art/gallery/a-king-of-sorts.jpg";
 import signSaysOpenPreview from "@/public/art/gallery/sign-says-open.jpg";
+import encroachingWinterPreview from "@/public/art/gallery/encroaching-winter.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -569,5 +572,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "13.38 × 17.84 in",
     picture: pictureFor(signSaysOpenSwatch),
+  },
+  {
+    id: "encroaching-winter",
+    slug: "encroaching-winter",
+    title: "Encroaching Winter",
+    year: 2026,
+    image: encroachingWinter,
+    thumbnail: encroachingWinterPreview,
+    imageWidth: encroachingWinter.width,
+    imageHeight: encroachingWinter.height,
+    altText:
+      "A figure with short curly gray hair and pink glasses stands in a teal parka with a brown fur hood, a mint v-neck, mustard shorts, pink slouch socks, and pale blue shoes, beside a snowman with a carrot nose, a blue and magenta striped scarf, coal buttons, and a top hat fallen at its feet, against an orange panel.",
+    displayOrder: 30,
+    medium,
+    dimensions: "13.05 × 19.2 in",
+    picture: pictureFor(encroachingWinterSwatch),
   },
 ];

@@ -79,6 +79,7 @@ export const collections: Collection[] = [
       "presence-under-the-tree",
       "a-king-of-sorts",
       "sign-says-open",
+      "encroaching-winter",
     ],
   },
   {
