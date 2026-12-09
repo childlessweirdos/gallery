@@ -59,6 +59,8 @@ import signSaysOpen from "@/public/art/sign-says-open.jpg";
 import signSaysOpenSwatch from "@/public/art/sign-says-open-swatch.png";
 import encroachingWinter from "@/public/art/encroaching-winter.jpg";
 import encroachingWinterSwatch from "@/public/art/encroaching-winter-swatch.png";
+import labRats from "@/public/art/lab-rats.jpg";
+import labRatsSwatch from "@/public/art/lab-rats-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -89,6 +91,7 @@ import presenceUnderTheTreePreview from "@/public/art/gallery/presence-under-the
 import aKingOfSortsPreview from "@/public/art/gallery/a-king-of-sorts.jpg";
 import signSaysOpenPreview from "@/public/art/gallery/sign-says-open.jpg";
 import encroachingWinterPreview from "@/public/art/gallery/encroaching-winter.jpg";
+import labRatsPreview from "@/public/art/gallery/lab-rats.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -588,5 +591,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "13.05 × 19.2 in",
     picture: pictureFor(encroachingWinterSwatch),
+  },
+  {
+    id: "lab-rats",
+    slug: "lab-rats",
+    title: "Lab Rats",
+    year: 2026,
+    image: labRats,
+    thumbnail: labRatsPreview,
+    imageWidth: labRats.width,
+    imageHeight: labRats.height,
+    altText:
+      "A figure with short magenta hair and green star stickers stands barefoot inside a tall glass test tube, in an open white lab coat, green gloves, and torn gray thigh-high stockings, with a star tattoo on one arm. Two mice in lab coats stand beside the tube, one holding a beaker, against yellow and green circles.",
+    displayOrder: 31,
+    medium,
+    dimensions: "12.29 × 17.38 in",
+    picture: pictureFor(labRatsSwatch),
   },
 ];

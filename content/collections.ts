@@ -80,6 +80,7 @@ export const collections: Collection[] = [
       "a-king-of-sorts",
       "sign-says-open",
       "encroaching-winter",
+      "lab-rats",
     ],
   },
   {
