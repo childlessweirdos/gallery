@@ -35,6 +35,7 @@ export const collections: Collection[] = [
       "its-a-limited-edition",
       "same-sorta",
       "adjustments-are-possible",
+      "did-i-pack-a-towel",
     ],
   },
   {
@@ -81,6 +82,7 @@ export const collections: Collection[] = [
       "sign-says-open",
       "encroaching-winter",
       "lab-rats",
+      "did-i-pack-a-towel",
     ],
   },
   {

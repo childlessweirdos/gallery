@@ -61,6 +61,8 @@ import encroachingWinter from "@/public/art/encroaching-winter.jpg";
 import encroachingWinterSwatch from "@/public/art/encroaching-winter-swatch.png";
 import labRats from "@/public/art/lab-rats.jpg";
 import labRatsSwatch from "@/public/art/lab-rats-swatch.png";
+import didIPackATowel from "@/public/art/did-i-pack-a-towel.jpg";
+import didIPackATowelSwatch from "@/public/art/did-i-pack-a-towel-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -92,6 +94,7 @@ import aKingOfSortsPreview from "@/public/art/gallery/a-king-of-sorts.jpg";
 import signSaysOpenPreview from "@/public/art/gallery/sign-says-open.jpg";
 import encroachingWinterPreview from "@/public/art/gallery/encroaching-winter.jpg";
 import labRatsPreview from "@/public/art/gallery/lab-rats.jpg";
+import didIPackATowelPreview from "@/public/art/gallery/did-i-pack-a-towel.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -607,5 +610,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.29 × 17.38 in",
     picture: pictureFor(labRatsSwatch),
+  },
+  {
+    id: "did-i-pack-a-towel",
+    slug: "did-i-pack-a-towel",
+    title: "Did I Pack a Towel",
+    year: 2026,
+    image: didIPackATowel,
+    thumbnail: didIPackATowelPreview,
+    imageWidth: didIPackATowel.width,
+    imageHeight: didIPackATowel.height,
+    altText:
+      "A green-skinned figure with long orange hair sits barefoot on an open yellow suitcase, in a pink robe, a blue cowl, purple shorts, and a white belt. Clothes spill from the case, with a small brown bottle, a red ball of yarn, and a mouse among them.",
+    displayOrder: 32,
+    medium,
+    dimensions: "12.6 × 18.53 in",
+    picture: pictureFor(didIPackATowelSwatch),
   },
 ];
