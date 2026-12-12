@@ -63,6 +63,8 @@ import labRats from "@/public/art/lab-rats.jpg";
 import labRatsSwatch from "@/public/art/lab-rats-swatch.png";
 import didIPackATowel from "@/public/art/did-i-pack-a-towel.jpg";
 import didIPackATowelSwatch from "@/public/art/did-i-pack-a-towel-swatch.png";
+import theSituationEscalates from "@/public/art/the-situation-escalates.jpg";
+import theSituationEscalatesSwatch from "@/public/art/the-situation-escalates-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -95,6 +97,7 @@ import signSaysOpenPreview from "@/public/art/gallery/sign-says-open.jpg";
 import encroachingWinterPreview from "@/public/art/gallery/encroaching-winter.jpg";
 import labRatsPreview from "@/public/art/gallery/lab-rats.jpg";
 import didIPackATowelPreview from "@/public/art/gallery/did-i-pack-a-towel.jpg";
+import theSituationEscalatesPreview from "@/public/art/gallery/the-situation-escalates.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -626,5 +629,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.6 × 18.53 in",
     picture: pictureFor(didIPackATowelSwatch),
+  },
+  {
+    id: "the-situation-escalates",
+    slug: "the-situation-escalates",
+    title: "The Situation Escalates",
+    year: 2026,
+    image: theSituationEscalates,
+    thumbnail: theSituationEscalatesPreview,
+    imageWidth: theSituationEscalates.width,
+    imageHeight: theSituationEscalates.height,
+    altText:
+      "A figure with a silver bob, green eyes, green drop earrings, and green nails sits on a gray ledge in an oversized yellow jacket, a black top, teal pants, and yellow heels, against a hot-pink panel with a palm at the upper left.",
+    displayOrder: 33,
+    medium,
+    dimensions: "12.31 × 17.78 in",
+    picture: pictureFor(theSituationEscalatesSwatch),
   },
 ];

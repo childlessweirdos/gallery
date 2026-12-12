@@ -83,6 +83,7 @@ export const collections: Collection[] = [
       "encroaching-winter",
       "lab-rats",
       "did-i-pack-a-towel",
+      "the-situation-escalates",
     ],
   },
   {
