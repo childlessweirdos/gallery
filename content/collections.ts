@@ -84,6 +84,7 @@ export const collections: Collection[] = [
       "lab-rats",
       "did-i-pack-a-towel",
       "the-situation-escalates",
+      "we-grow-at-our-own-pace",
     ],
   },
   {

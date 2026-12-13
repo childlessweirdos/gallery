@@ -65,6 +65,8 @@ import didIPackATowel from "@/public/art/did-i-pack-a-towel.jpg";
 import didIPackATowelSwatch from "@/public/art/did-i-pack-a-towel-swatch.png";
 import theSituationEscalates from "@/public/art/the-situation-escalates.jpg";
 import theSituationEscalatesSwatch from "@/public/art/the-situation-escalates-swatch.png";
+import weGrowAtOurOwnPace from "@/public/art/we-grow-at-our-own-pace.jpg";
+import weGrowAtOurOwnPaceSwatch from "@/public/art/we-grow-at-our-own-pace-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -98,6 +100,7 @@ import encroachingWinterPreview from "@/public/art/gallery/encroaching-winter.jp
 import labRatsPreview from "@/public/art/gallery/lab-rats.jpg";
 import didIPackATowelPreview from "@/public/art/gallery/did-i-pack-a-towel.jpg";
 import theSituationEscalatesPreview from "@/public/art/gallery/the-situation-escalates.jpg";
+import weGrowAtOurOwnPacePreview from "@/public/art/gallery/we-grow-at-our-own-pace.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -645,5 +648,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.31 × 17.78 in",
     picture: pictureFor(theSituationEscalatesSwatch),
+  },
+  {
+    id: "we-grow-at-our-own-pace",
+    slug: "we-grow-at-our-own-pace",
+    title: "We Grow at Our Own Pace",
+    year: 2026,
+    image: weGrowAtOurOwnPace,
+    thumbnail: weGrowAtOurOwnPacePreview,
+    imageWidth: weGrowAtOurOwnPace.width,
+    imageHeight: weGrowAtOurOwnPace.height,
+    altText:
+      "A figure with gray hair in a bun and white glasses stands barefoot in a hot-pink tank top and black shorts, holding a large monstera in a brown pot, against a dark blue circle. One mouse peeks from the leaves, and two mice on the ground carry small cacti, one with a pink flower.",
+    displayOrder: 34,
+    medium,
+    dimensions: "13.18 × 19.87 in",
+    picture: pictureFor(weGrowAtOurOwnPaceSwatch),
   },
 ];
