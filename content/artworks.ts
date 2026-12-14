@@ -67,6 +67,8 @@ import theSituationEscalates from "@/public/art/the-situation-escalates.jpg";
 import theSituationEscalatesSwatch from "@/public/art/the-situation-escalates-swatch.png";
 import weGrowAtOurOwnPace from "@/public/art/we-grow-at-our-own-pace.jpg";
 import weGrowAtOurOwnPaceSwatch from "@/public/art/we-grow-at-our-own-pace-swatch.png";
+import fullService from "@/public/art/full-service.jpg";
+import fullServiceSwatch from "@/public/art/full-service-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -101,6 +103,7 @@ import labRatsPreview from "@/public/art/gallery/lab-rats.jpg";
 import didIPackATowelPreview from "@/public/art/gallery/did-i-pack-a-towel.jpg";
 import theSituationEscalatesPreview from "@/public/art/gallery/the-situation-escalates.jpg";
 import weGrowAtOurOwnPacePreview from "@/public/art/gallery/we-grow-at-our-own-pace.jpg";
+import fullServicePreview from "@/public/art/gallery/full-service.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -664,5 +667,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "13.18 × 19.87 in",
     picture: pictureFor(weGrowAtOurOwnPaceSwatch),
+  },
+  {
+    id: "full-service",
+    slug: "full-service",
+    title: "Full Service",
+    year: 2026,
+    image: fullService,
+    thumbnail: fullServicePreview,
+    imageWidth: fullService.width,
+    imageHeight: fullService.height,
+    altText:
+      "A figure with long brown hair and purple glasses stands barefoot in a white double-breasted chef's coat and olive shorts, one hand on a hip, holding a wooden charcuterie board overhead against a purple panel. The board carries grapes, cheese, bread, and olives. One mouse hangs from the board's edge and another stands on the board ringing a bell.",
+    displayOrder: 35,
+    medium,
+    dimensions: "12.34 × 18.97 in",
+    picture: pictureFor(fullServiceSwatch),
   },
 ];

@@ -85,6 +85,7 @@ export const collections: Collection[] = [
       "did-i-pack-a-towel",
       "the-situation-escalates",
       "we-grow-at-our-own-pace",
+      "full-service",
     ],
   },
   {
