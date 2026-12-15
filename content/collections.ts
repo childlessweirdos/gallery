@@ -36,6 +36,7 @@ export const collections: Collection[] = [
       "same-sorta",
       "adjustments-are-possible",
       "did-i-pack-a-towel",
+      "ru-ru-rumi-roulette",
     ],
   },
   {

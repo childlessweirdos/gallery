@@ -69,6 +69,8 @@ import weGrowAtOurOwnPace from "@/public/art/we-grow-at-our-own-pace.jpg";
 import weGrowAtOurOwnPaceSwatch from "@/public/art/we-grow-at-our-own-pace-swatch.png";
 import fullService from "@/public/art/full-service.jpg";
 import fullServiceSwatch from "@/public/art/full-service-swatch.png";
+import ruRuRumiRoulette from "@/public/art/ru-ru-rumi-roulette.jpg";
+import ruRuRumiRouletteSwatch from "@/public/art/ru-ru-rumi-roulette-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -104,6 +106,7 @@ import didIPackATowelPreview from "@/public/art/gallery/did-i-pack-a-towel.jpg";
 import theSituationEscalatesPreview from "@/public/art/gallery/the-situation-escalates.jpg";
 import weGrowAtOurOwnPacePreview from "@/public/art/gallery/we-grow-at-our-own-pace.jpg";
 import fullServicePreview from "@/public/art/gallery/full-service.jpg";
+import ruRuRumiRoulettePreview from "@/public/art/gallery/ru-ru-rumi-roulette.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -683,5 +686,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.34 × 18.97 in",
     picture: pictureFor(fullServiceSwatch),
+  },
+  {
+    id: "ru-ru-rumi-roulette",
+    slug: "ru-ru-rumi-roulette",
+    title: "Ru-Ru-Rumi-Roulette",
+    year: 2026,
+    image: ruRuRumiRoulette,
+    thumbnail: ruRuRumiRoulettePreview,
+    imageWidth: ruRuRumiRoulette.width,
+    imageHeight: ruRuRumiRoulette.height,
+    altText:
+      "Two figures stand against an orange circle and a purple block. The pale blue figure has silver hair, a pink crop top, pink shorts, and pink boots, and holds a silver pistol. The green figure has pink hair, black stars on one arm, a yellow crop top, yellow shorts, and yellow boots, and holds a gold pistol. A small spaceship flies above them, and a mouse stands at their feet.",
+    displayOrder: 36,
+    medium,
+    dimensions: "12.88 × 18.74 in",
+    picture: pictureFor(ruRuRumiRouletteSwatch),
   },
 ];
