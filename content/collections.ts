@@ -99,4 +99,14 @@ export const collections: Collection[] = [
     displayOrder: 4,
     pieces: [],
   },
+  {
+    id: "wild-downtown",
+    slug: "wild-downtown",
+    title: "Wild Downtown",
+    subtitle: "What a bunch of Animals.",
+    description: "Characters from Wild Downtown.",
+    enabled: true,
+    displayOrder: 5,
+    pieces: ["momo-the-panda-you-need-something"],
+  },
 ];
