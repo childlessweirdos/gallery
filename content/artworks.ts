@@ -73,6 +73,8 @@ import ruRuRumiRoulette from "@/public/art/ru-ru-rumi-roulette.jpg";
 import ruRuRumiRouletteSwatch from "@/public/art/ru-ru-rumi-roulette-swatch.png";
 import momoThePandaYouNeedSomething from "@/public/art/momo-the-panda-you-need-something.jpg";
 import momoThePandaYouNeedSomethingSwatch from "@/public/art/momo-the-panda-you-need-something-swatch.png";
+import onePunchIsEnough from "@/public/art/one-punch-is-enough.jpg";
+import onePunchIsEnoughSwatch from "@/public/art/one-punch-is-enough-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -110,6 +112,7 @@ import weGrowAtOurOwnPacePreview from "@/public/art/gallery/we-grow-at-our-own-p
 import fullServicePreview from "@/public/art/gallery/full-service.jpg";
 import ruRuRumiRoulettePreview from "@/public/art/gallery/ru-ru-rumi-roulette.jpg";
 import momoThePandaYouNeedSomethingPreview from "@/public/art/gallery/momo-the-panda-you-need-something.jpg";
+import onePunchIsEnoughPreview from "@/public/art/gallery/one-punch-is-enough.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -721,5 +724,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "13.42 × 17.84 in",
     picture: pictureFor(momoThePandaYouNeedSomethingSwatch),
+  },
+  {
+    id: "one-punch-is-enough",
+    slug: "one-punch-is-enough",
+    title: "One Punch is Enough",
+    year: 2026,
+    image: onePunchIsEnough,
+    thumbnail: onePunchIsEnoughPreview,
+    imageWidth: onePunchIsEnough.width,
+    imageHeight: onePunchIsEnough.height,
+    altText:
+      "A barefoot figure with a brown bob, a pink mark on one cheek, and white hand wraps stands in a teal crop top and teal shorts with pink trim, one fist against a red heavy bag. The bag hangs from a chain and has a drawn eye, a green teardrop, a torn patch, and a stitched seam. An orange panel is behind them. One mouse clings to the top of the bag, and another stands on the floor holding a pink ribbon.",
+    displayOrder: 38,
+    medium,
+    dimensions: "12.76 × 19.67 in",
+    picture: pictureFor(onePunchIsEnoughSwatch),
   },
 ];
