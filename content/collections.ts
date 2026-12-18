@@ -42,12 +42,20 @@ export const collections: Collection[] = [
   {
     id: "byom",
     slug: "byom",
-    title: "BYOM",
-    subtitle: "Bring your own music.",
-    description: "Instruments, performance, listening, and the pieces that belong with them.",
+    title: "The Show Must Go On!",
+    subtitle: "If we are here, there will at least be a spectacle.",
+    description: "If we are here, there will at least be a spectacle.",
     enabled: true,
     displayOrder: 2,
-    pieces: ["guqin", "for-dexter", "bubble-matic", "listening-party", "echo-my-location", "oh-my-paper-stars"],
+    pieces: [
+      "guqin",
+      "for-dexter",
+      "bubble-matic",
+      "listening-party",
+      "echo-my-location",
+      "oh-my-paper-stars",
+      "full-service",
+    ],
   },
   {
     id: "beautifully-strange",
@@ -108,6 +116,6 @@ export const collections: Collection[] = [
     description: "Characters from Wild Downtown.",
     enabled: true,
     displayOrder: 5,
-    pieces: ["momo-the-panda-you-need-something"],
+    pieces: ["momo-the-panda-you-need-something", "out-fox-a-fox"],
   },
 ];

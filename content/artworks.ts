@@ -75,6 +75,8 @@ import momoThePandaYouNeedSomething from "@/public/art/momo-the-panda-you-need-s
 import momoThePandaYouNeedSomethingSwatch from "@/public/art/momo-the-panda-you-need-something-swatch.png";
 import onePunchIsEnough from "@/public/art/one-punch-is-enough.jpg";
 import onePunchIsEnoughSwatch from "@/public/art/one-punch-is-enough-swatch.png";
+import outFoxAFox from "@/public/art/out-fox-a-fox.jpg";
+import outFoxAFoxSwatch from "@/public/art/out-fox-a-fox-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -113,6 +115,7 @@ import fullServicePreview from "@/public/art/gallery/full-service.jpg";
 import ruRuRumiRoulettePreview from "@/public/art/gallery/ru-ru-rumi-roulette.jpg";
 import momoThePandaYouNeedSomethingPreview from "@/public/art/gallery/momo-the-panda-you-need-something.jpg";
 import onePunchIsEnoughPreview from "@/public/art/gallery/one-punch-is-enough.jpg";
+import outFoxAFoxPreview from "@/public/art/gallery/out-fox-a-fox.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -740,5 +743,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.76 × 19.67 in",
     picture: pictureFor(onePunchIsEnoughSwatch),
+  },
+  {
+    id: "out-fox-a-fox",
+    slug: "out-fox-a-fox",
+    title: "Out Fox a Fox",
+    year: 2026,
+    image: outFoxAFox,
+    thumbnail: outFoxAFoxPreview,
+    imageWidth: outFoxAFox.width,
+    imageHeight: outFoxAFox.height,
+    altText:
+      "Two barefoot fox-eared figures stand against a circle split between burgundy and yellow, with two red flags on the yellow half. The left figure has pink hair, a straw hat with a leaf, a green shirt, blue shorts, and a tool belt, and holds a paper lantern and a folded paper. A ringed brown tail hangs behind them. The right figure has green hair, a large white tail, and an orange outfit, one hand on a hip and the other shading their eyes. A red line runs along the ground.",
+    displayOrder: 39,
+    medium,
+    dimensions: "12.55 × 17.46 in",
+    picture: pictureFor(outFoxAFoxSwatch),
   },
 ];

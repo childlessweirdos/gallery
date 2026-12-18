@@ -5,7 +5,7 @@ import { getCollectionArtworks, getCollections } from "@/lib/collections";
 
 export const metadata: Metadata = {
   title: "Gallery",
-  description: `Drawings by ${site.artist}, hung in collections: Out of This World, BYOM, Beautifully Strange, and Wild Downtown.`,
+  description: `Drawings by ${site.artist}, hung in collections: Out of This World, The Show Must Go On!, Beautifully Strange, and Wild Downtown.`,
 };
 
 export default function WorkPage() {
