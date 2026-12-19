@@ -77,6 +77,8 @@ import onePunchIsEnough from "@/public/art/one-punch-is-enough.jpg";
 import onePunchIsEnoughSwatch from "@/public/art/one-punch-is-enough-swatch.png";
 import outFoxAFox from "@/public/art/out-fox-a-fox.jpg";
 import outFoxAFoxSwatch from "@/public/art/out-fox-a-fox-swatch.png";
+import beingYourselfWithoutANet from "@/public/art/being-yourself-without-a-net.jpg";
+import beingYourselfWithoutANetSwatch from "@/public/art/being-yourself-without-a-net-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -116,6 +118,7 @@ import ruRuRumiRoulettePreview from "@/public/art/gallery/ru-ru-rumi-roulette.jp
 import momoThePandaYouNeedSomethingPreview from "@/public/art/gallery/momo-the-panda-you-need-something.jpg";
 import onePunchIsEnoughPreview from "@/public/art/gallery/one-punch-is-enough.jpg";
 import outFoxAFoxPreview from "@/public/art/gallery/out-fox-a-fox.jpg";
+import beingYourselfWithoutANetPreview from "@/public/art/gallery/being-yourself-without-a-net.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -759,5 +762,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.55 × 17.46 in",
     picture: pictureFor(outFoxAFoxSwatch),
+  },
+  {
+    id: "being-yourself-without-a-net",
+    slug: "being-yourself-without-a-net",
+    title: "Being Yourself Without a Net",
+    year: 2026,
+    image: beingYourselfWithoutANet,
+    thumbnail: beingYourselfWithoutANetPreview,
+    imageWidth: beingYourselfWithoutANet.width,
+    imageHeight: beingYourselfWithoutANet.height,
+    altText:
+      "A figure with short silver hair, pink eye makeup, and a yellow flower at one ear kneels on a tightrope in a pink dress with a gold sash and yellow ruffles, pink strappy heels, and a flowing teal scarf held overhead. An orange panel stands behind them. One mouse in a pink bow stands on the rope, and another mouse hangs from a pink ribbon.",
+    displayOrder: 40,
+    medium,
+    dimensions: "12.65 × 16.57 in",
+    picture: pictureFor(beingYourselfWithoutANetSwatch),
   },
 ];

@@ -55,6 +55,7 @@ export const collections: Collection[] = [
       "echo-my-location",
       "oh-my-paper-stars",
       "full-service",
+      "being-yourself-without-a-net",
     ],
   },
   {
