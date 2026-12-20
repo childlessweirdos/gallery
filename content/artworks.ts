@@ -79,6 +79,8 @@ import outFoxAFox from "@/public/art/out-fox-a-fox.jpg";
 import outFoxAFoxSwatch from "@/public/art/out-fox-a-fox-swatch.png";
 import beingYourselfWithoutANet from "@/public/art/being-yourself-without-a-net.jpg";
 import beingYourselfWithoutANetSwatch from "@/public/art/being-yourself-without-a-net-swatch.png";
+import whyAreYouLikeThis from "@/public/art/why-are-you-like-this.jpg";
+import whyAreYouLikeThisSwatch from "@/public/art/why-are-you-like-this-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -119,6 +121,7 @@ import momoThePandaYouNeedSomethingPreview from "@/public/art/gallery/momo-the-p
 import onePunchIsEnoughPreview from "@/public/art/gallery/one-punch-is-enough.jpg";
 import outFoxAFoxPreview from "@/public/art/gallery/out-fox-a-fox.jpg";
 import beingYourselfWithoutANetPreview from "@/public/art/gallery/being-yourself-without-a-net.jpg";
+import whyAreYouLikeThisPreview from "@/public/art/gallery/why-are-you-like-this.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -778,5 +781,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.65 × 16.57 in",
     picture: pictureFor(beingYourselfWithoutANetSwatch),
+  },
+  {
+    id: "why-are-you-like-this",
+    slug: "why-are-you-like-this",
+    title: "Why Are You Like This",
+    year: 2026,
+    image: whyAreYouLikeThis,
+    thumbnail: whyAreYouLikeThisPreview,
+    imageWidth: whyAreYouLikeThis.width,
+    imageHeight: whyAreYouLikeThis.height,
+    altText:
+      "A barefoot figure with long red hair stands in an orange tank top and wide blue jeans, one hand on a hip, holding a lime-green shirt patterned with yellow ducks. A seated figure with curly gray hair, white glasses, and a gold earring sits cross-legged in an orange tank top and dark pants, arms folded. A green panel stands behind them. One mouse in a green top stands on the panel, and another mouse in a pink top sits on the seated figure's knee.",
+    displayOrder: 41,
+    medium,
+    dimensions: "12.61 × 16.47 in",
+    picture: pictureFor(whyAreYouLikeThisSwatch),
   },
 ];

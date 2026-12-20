@@ -97,6 +97,7 @@ export const collections: Collection[] = [
       "we-grow-at-our-own-pace",
       "full-service",
       "one-punch-is-enough",
+      "why-are-you-like-this",
     ],
   },
   {
