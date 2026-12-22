@@ -81,6 +81,8 @@ import beingYourselfWithoutANet from "@/public/art/being-yourself-without-a-net.
 import beingYourselfWithoutANetSwatch from "@/public/art/being-yourself-without-a-net-swatch.png";
 import whyAreYouLikeThis from "@/public/art/why-are-you-like-this.jpg";
 import whyAreYouLikeThisSwatch from "@/public/art/why-are-you-like-this-swatch.png";
+import aThreeRingSituation from "@/public/art/a-three-ring-situation.jpg";
+import aThreeRingSituationSwatch from "@/public/art/a-three-ring-situation-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -122,6 +124,7 @@ import onePunchIsEnoughPreview from "@/public/art/gallery/one-punch-is-enough.jp
 import outFoxAFoxPreview from "@/public/art/gallery/out-fox-a-fox.jpg";
 import beingYourselfWithoutANetPreview from "@/public/art/gallery/being-yourself-without-a-net.jpg";
 import whyAreYouLikeThisPreview from "@/public/art/gallery/why-are-you-like-this.jpg";
+import aThreeRingSituationPreview from "@/public/art/gallery/a-three-ring-situation.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -797,5 +800,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.61 × 16.47 in",
     picture: pictureFor(whyAreYouLikeThisSwatch),
+  },
+  {
+    id: "a-three-ring-situation",
+    slug: "a-three-ring-situation",
+    title: "A Three Ring Situation",
+    year: 2026,
+    image: aThreeRingSituation,
+    thumbnail: aThreeRingSituationPreview,
+    imageWidth: aThreeRingSituation.width,
+    imageHeight: aThreeRingSituation.height,
+    altText:
+      "A green-skinned figure with pointed ears, short green hair, and gold cheek marks stands in a white ruff, a yellow diamond sleeve, and a purple-and-pink harlequin suit, one arm raised toward an orange panel with yellow rings. A long green tail curves beside them. They wear purple heels with white pom-poms. One mouse rides a unicycle, and another mouse juggles.",
+    displayOrder: 42,
+    medium,
+    dimensions: "12.59 × 18.08 in",
+    picture: pictureFor(aThreeRingSituationSwatch),
   },
 ];
