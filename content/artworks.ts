@@ -83,6 +83,8 @@ import whyAreYouLikeThis from "@/public/art/why-are-you-like-this.jpg";
 import whyAreYouLikeThisSwatch from "@/public/art/why-are-you-like-this-swatch.png";
 import aThreeRingSituation from "@/public/art/a-three-ring-situation.jpg";
 import aThreeRingSituationSwatch from "@/public/art/a-three-ring-situation-swatch.png";
+import sneakAttack from "@/public/art/sneak-attack.jpg";
+import sneakAttackSwatch from "@/public/art/sneak-attack-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -125,6 +127,7 @@ import outFoxAFoxPreview from "@/public/art/gallery/out-fox-a-fox.jpg";
 import beingYourselfWithoutANetPreview from "@/public/art/gallery/being-yourself-without-a-net.jpg";
 import whyAreYouLikeThisPreview from "@/public/art/gallery/why-are-you-like-this.jpg";
 import aThreeRingSituationPreview from "@/public/art/gallery/a-three-ring-situation.jpg";
+import sneakAttackPreview from "@/public/art/gallery/sneak-attack.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -816,5 +819,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.59 × 18.08 in",
     picture: pictureFor(aThreeRingSituationSwatch),
+  },
+  {
+    id: "sneak-attack",
+    slug: "sneak-attack",
+    title: "Sneak Attack",
+    year: 2026,
+    image: sneakAttack,
+    thumbnail: sneakAttackPreview,
+    imageWidth: sneakAttack.width,
+    imageHeight: sneakAttack.height,
+    altText:
+      "Two figures walk hand in hand. The left figure has long orange hair, a pink bow, and a small winged creature on one shoulder, and wears an off-shoulder pink sweater, a magenta pleated skirt, and pink heels. The right figure has short brown hair, a pink high-neck crop top, teal shorts, a brown belt, and gray sneakers, and holds a bouquet of red and yellow tulips. A yellow disc stands behind them. A second winged figure with a bow floats at the upper right.",
+    displayOrder: 43,
+    medium,
+    dimensions: "12.77 × 17.42 in",
+    picture: pictureFor(sneakAttackSwatch),
   },
 ];

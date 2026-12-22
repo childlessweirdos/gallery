@@ -99,6 +99,7 @@ export const collections: Collection[] = [
       "full-service",
       "one-punch-is-enough",
       "why-are-you-like-this",
+      "sneak-attack",
     ],
   },
   {
