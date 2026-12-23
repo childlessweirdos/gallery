@@ -85,6 +85,8 @@ import aThreeRingSituation from "@/public/art/a-three-ring-situation.jpg";
 import aThreeRingSituationSwatch from "@/public/art/a-three-ring-situation-swatch.png";
 import sneakAttack from "@/public/art/sneak-attack.jpg";
 import sneakAttackSwatch from "@/public/art/sneak-attack-swatch.png";
+import aTouchOfPittsburghWinter from "@/public/art/a-touch-of-pittsburgh-winter.jpg";
+import aTouchOfPittsburghWinterSwatch from "@/public/art/a-touch-of-pittsburgh-winter-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -128,11 +130,15 @@ import beingYourselfWithoutANetPreview from "@/public/art/gallery/being-yourself
 import whyAreYouLikeThisPreview from "@/public/art/gallery/why-are-you-like-this.jpg";
 import aThreeRingSituationPreview from "@/public/art/gallery/a-three-ring-situation.jpg";
 import sneakAttackPreview from "@/public/art/gallery/sneak-attack.jpg";
+import aTouchOfPittsburghWinterPreview from "@/public/art/gallery/a-touch-of-pittsburgh-winter.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
 const medium =
   "Graphite, alcohol marker, and colored pencil on Canson XL Mixed Media, 98 lb, 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4) and Deleter White 2 (デリーターホワイト2).";
+
+const pittsburghWinterMedium =
+  "Graphite, alcohol marker, and colored pencil on Strathmore Bristol, 270 g/m², 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4), Deleter White 2 (デリーターホワイト2), and Dr. Ph. Martin's Bombay India Ink in Aqua.";
 
 function pictureFor(swatch: StaticImageData) {
   return {
@@ -835,5 +841,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.77 × 17.42 in",
     picture: pictureFor(sneakAttackSwatch),
+  },
+  {
+    id: "a-touch-of-pittsburgh-winter",
+    slug: "a-touch-of-pittsburgh-winter",
+    title: "A Touch of Pittsburgh Winter",
+    year: 2026,
+    image: aTouchOfPittsburghWinter,
+    thumbnail: aTouchOfPittsburghWinterPreview,
+    imageWidth: aTouchOfPittsburghWinter.width,
+    imageHeight: aTouchOfPittsburghWinter.height,
+    altText:
+      "A figure with curly gray hair, a red cap, and glasses stands in a magenta hooded raincoat, dark pants, and red rain boots, one hand in a pocket, holding an orange umbrella. A teal striped panel stands behind them, with rain falling. A gray mouse holds a small red umbrella at their feet.",
+    displayOrder: 44,
+    medium: pittsburghWinterMedium,
+    dimensions: "12.75 × 19.05 in",
+    picture: pictureFor(aTouchOfPittsburghWinterSwatch),
   },
 ];

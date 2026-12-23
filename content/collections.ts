@@ -100,6 +100,7 @@ export const collections: Collection[] = [
       "one-punch-is-enough",
       "why-are-you-like-this",
       "sneak-attack",
+      "a-touch-of-pittsburgh-winter",
     ],
   },
   {
