@@ -87,6 +87,8 @@ import sneakAttack from "@/public/art/sneak-attack.jpg";
 import sneakAttackSwatch from "@/public/art/sneak-attack-swatch.png";
 import aTouchOfPittsburghWinter from "@/public/art/a-touch-of-pittsburgh-winter.jpg";
 import aTouchOfPittsburghWinterSwatch from "@/public/art/a-touch-of-pittsburgh-winter-swatch.png";
+import iNeverGoWithoutIt from "@/public/art/i-never-go-without-it.jpg";
+import iNeverGoWithoutItSwatch from "@/public/art/i-never-go-without-it-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -131,6 +133,7 @@ import whyAreYouLikeThisPreview from "@/public/art/gallery/why-are-you-like-this
 import aThreeRingSituationPreview from "@/public/art/gallery/a-three-ring-situation.jpg";
 import sneakAttackPreview from "@/public/art/gallery/sneak-attack.jpg";
 import aTouchOfPittsburghWinterPreview from "@/public/art/gallery/a-touch-of-pittsburgh-winter.jpg";
+import iNeverGoWithoutItPreview from "@/public/art/gallery/i-never-go-without-it.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -857,5 +860,21 @@ export const artworks: Artwork[] = [
     medium: pittsburghWinterMedium,
     dimensions: "12.75 × 19.05 in",
     picture: pictureFor(aTouchOfPittsburghWinterSwatch),
+  },
+  {
+    id: "i-never-go-without-it",
+    slug: "i-never-go-without-it",
+    title: "I Never Go Without It",
+    year: 2026,
+    image: iNeverGoWithoutIt,
+    thumbnail: iNeverGoWithoutItPreview,
+    imageWidth: iNeverGoWithoutIt.width,
+    imageHeight: iNeverGoWithoutIt.height,
+    altText:
+      "A figure with long wavy orange hair and round sunglasses sits at a table in a yellow sleeveless top, chin resting on one hand, pouring from a pale carton labeled KWIR into a pink cup and saucer. Teal polish covers the nails. A lime-green triangle stands behind them.",
+    displayOrder: 45,
+    medium,
+    dimensions: "12.75 × 17.22 in",
+    picture: pictureFor(iNeverGoWithoutItSwatch),
   },
 ];
