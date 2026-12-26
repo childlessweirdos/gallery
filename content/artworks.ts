@@ -146,6 +146,9 @@ const medium =
 const pittsburghWinterMedium =
   "Graphite, alcohol marker, and colored pencil on Strathmore Bristol, 270 g/m², 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4), Deleter White 2 (デリーターホワイト2), and Dr. Ph. Martin's Bombay India Ink in Aqua.";
 
+const sparkleAndShineMedium =
+  "Graphite, alcohol marker, and colored pencil on Canson Mixed Media, 138 lb, 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4) and Deleter White 2 (デリーターホワイト2).";
+
 function pictureFor(swatch: StaticImageData) {
   return {
     note: "Photograph of the illustration, developed to sRGB.",
@@ -892,7 +895,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with long wavy brown hair, purple glasses, and gold earrings stands in a sparkling red gown with a high slit and red heels, holding a tray with a KWIR bottle and two orange drinks, a lemon slice lifted toward their mouth. A teal disc stands behind them.",
     displayOrder: 46,
-    medium,
+    medium: sparkleAndShineMedium,
     dimensions: "12.17 × 17.90 in",
     picture: pictureFor(sparkleAndShineSwatch),
   },
