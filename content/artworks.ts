@@ -89,6 +89,8 @@ import aTouchOfPittsburghWinter from "@/public/art/a-touch-of-pittsburgh-winter.
 import aTouchOfPittsburghWinterSwatch from "@/public/art/a-touch-of-pittsburgh-winter-swatch.png";
 import iNeverGoWithoutIt from "@/public/art/i-never-go-without-it.jpg";
 import iNeverGoWithoutItSwatch from "@/public/art/i-never-go-without-it-swatch.png";
+import sparkleAndShine from "@/public/art/sparkle-and-shine.jpg";
+import sparkleAndShineSwatch from "@/public/art/sparkle-and-shine-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -134,6 +136,7 @@ import aThreeRingSituationPreview from "@/public/art/gallery/a-three-ring-situat
 import sneakAttackPreview from "@/public/art/gallery/sneak-attack.jpg";
 import aTouchOfPittsburghWinterPreview from "@/public/art/gallery/a-touch-of-pittsburgh-winter.jpg";
 import iNeverGoWithoutItPreview from "@/public/art/gallery/i-never-go-without-it.jpg";
+import sparkleAndShinePreview from "@/public/art/gallery/sparkle-and-shine.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -876,5 +879,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.75 × 17.22 in",
     picture: pictureFor(iNeverGoWithoutItSwatch),
+  },
+  {
+    id: "sparkle-and-shine",
+    slug: "sparkle-and-shine",
+    title: "Sparkle and Shine",
+    year: 2026,
+    image: sparkleAndShine,
+    thumbnail: sparkleAndShinePreview,
+    imageWidth: sparkleAndShine.width,
+    imageHeight: sparkleAndShine.height,
+    altText:
+      "A figure with long wavy brown hair, purple glasses, and gold earrings stands in a sparkling red gown with a high slit and red heels, holding a tray with a KWIR bottle and two orange drinks, a lemon slice lifted toward their mouth. A teal disc stands behind them.",
+    displayOrder: 46,
+    medium,
+    dimensions: "12.17 × 17.90 in",
+    picture: pictureFor(sparkleAndShineSwatch),
   },
 ];
