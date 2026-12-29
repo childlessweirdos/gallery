@@ -93,6 +93,8 @@ import sparkleAndShine from "@/public/art/sparkle-and-shine.jpg";
 import sparkleAndShineSwatch from "@/public/art/sparkle-and-shine-swatch.png";
 import saniTea from "@/public/art/sani-tea.jpg";
 import saniTeaSwatch from "@/public/art/sani-tea-swatch.png";
+import lemonLimeAndShine from "@/public/art/lemon-lime-and-shine.jpg";
+import lemonLimeAndShineSwatch from "@/public/art/lemon-lime-and-shine-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -140,6 +142,7 @@ import aTouchOfPittsburghWinterPreview from "@/public/art/gallery/a-touch-of-pit
 import iNeverGoWithoutItPreview from "@/public/art/gallery/i-never-go-without-it.jpg";
 import sparkleAndShinePreview from "@/public/art/gallery/sparkle-and-shine.jpg";
 import saniTeaPreview from "@/public/art/gallery/sani-tea.jpg";
+import lemonLimeAndShinePreview from "@/public/art/gallery/lemon-lime-and-shine.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -917,5 +920,21 @@ export const artworks: Artwork[] = [
     medium: canson138Medium,
     dimensions: "12.77 × 17.5 in",
     picture: pictureFor(saniTeaSwatch),
+  },
+  {
+    id: "lemon-lime-and-shine",
+    slug: "lemon-lime-and-shine",
+    title: "Lemon Lime and Shine",
+    year: 2026,
+    image: lemonLimeAndShine,
+    thumbnail: lemonLimeAndShinePreview,
+    imageWidth: lemonLimeAndShine.width,
+    imageHeight: lemonLimeAndShine.height,
+    altText:
+      "Two figures stand arm in arm. The left figure has gray hair, pointed animal ears, and a large fluffy gray-and-white tail, and wears a yellow cropped top with a lemon slice and frog clasps, beige shorts, a yellow belt, and yellow platform sandals. The right figure has magenta hair, animal ears, glasses on the head, a green choker, and a large striped reddish-brown tail, and wears a lime-green ribbed crop top, a lime-green pleated skirt, and magenta platform boots, one hand raised in a peace sign with green clovers on the arm. A deep magenta rectangle stands behind them, and a coral rectangle sits at their feet. A small orange creature plays a violin at the upper right. A tiny still life of a bottle, a lemon slice, and a rotary phone sits at the lower right.",
+    displayOrder: 48,
+    medium,
+    dimensions: "13.35 × 17.92 in",
+    picture: pictureFor(lemonLimeAndShineSwatch),
   },
 ];

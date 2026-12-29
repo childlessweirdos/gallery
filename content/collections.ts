@@ -124,6 +124,6 @@ export const collections: Collection[] = [
     description: "Characters from Wild Downtown.",
     enabled: true,
     displayOrder: 5,
-    pieces: ["momo-the-panda-you-need-something", "out-fox-a-fox", "a-three-ring-situation"],
+    pieces: ["momo-the-panda-you-need-something", "out-fox-a-fox", "a-three-ring-situation", "lemon-lime-and-shine"],
   },
 ];
