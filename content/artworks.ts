@@ -91,6 +91,8 @@ import iNeverGoWithoutIt from "@/public/art/i-never-go-without-it.jpg";
 import iNeverGoWithoutItSwatch from "@/public/art/i-never-go-without-it-swatch.png";
 import sparkleAndShine from "@/public/art/sparkle-and-shine.jpg";
 import sparkleAndShineSwatch from "@/public/art/sparkle-and-shine-swatch.png";
+import saniTea from "@/public/art/sani-tea.jpg";
+import saniTeaSwatch from "@/public/art/sani-tea-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -137,6 +139,7 @@ import sneakAttackPreview from "@/public/art/gallery/sneak-attack.jpg";
 import aTouchOfPittsburghWinterPreview from "@/public/art/gallery/a-touch-of-pittsburgh-winter.jpg";
 import iNeverGoWithoutItPreview from "@/public/art/gallery/i-never-go-without-it.jpg";
 import sparkleAndShinePreview from "@/public/art/gallery/sparkle-and-shine.jpg";
+import saniTeaPreview from "@/public/art/gallery/sani-tea.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -146,7 +149,7 @@ const medium =
 const pittsburghWinterMedium =
   "Graphite, alcohol marker, and colored pencil on Strathmore Bristol, 270 g/m², 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4), Deleter White 2 (デリーターホワイト2), and Dr. Ph. Martin's Bombay India Ink in Aqua.";
 
-const sparkleAndShineMedium =
+const canson138Medium =
   "Graphite, alcohol marker, and colored pencil on Canson Mixed Media, 138 lb, 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4) and Deleter White 2 (デリーターホワイト2).";
 
 function pictureFor(swatch: StaticImageData) {
@@ -895,8 +898,24 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with long wavy brown hair, purple glasses, and gold earrings stands in a sparkling red gown with a high slit and red heels, holding a tray with a KWIR bottle and two orange drinks, a lemon slice lifted toward their mouth. A teal disc stands behind them.",
     displayOrder: 46,
-    medium: sparkleAndShineMedium,
+    medium: canson138Medium,
     dimensions: "12.17 × 17.90 in",
     picture: pictureFor(sparkleAndShineSwatch),
+  },
+  {
+    id: "sani-tea",
+    slug: "sani-tea",
+    title: "Sani-Tea",
+    year: 2026,
+    image: saniTea,
+    thumbnail: saniTeaPreview,
+    imageWidth: saniTea.width,
+    imageHeight: saniTea.height,
+    altText:
+      "Two figures sit on stools at a tall orange tea stand. The left figure, with gray hair, glasses, a black top hat, a yellow sleeveless top, and pink tights, pours from a red kettle into a small cup. The right figure, with long orange hair, glasses, a black top hat, a teal sleeveless top, and a lime-green skirt, holds a cup and saucer with one finger raised. A teapot tips above a stack of cakes, sandwiches, and cups, with a small creature clinging to the stand.",
+    displayOrder: 47,
+    medium: canson138Medium,
+    dimensions: "12.77 × 17.5 in",
+    picture: pictureFor(saniTeaSwatch),
   },
 ];

@@ -103,6 +103,7 @@ export const collections: Collection[] = [
       "a-touch-of-pittsburgh-winter",
       "i-never-go-without-it",
       "sparkle-and-shine",
+      "sani-tea",
     ],
   },
   {
