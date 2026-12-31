@@ -148,8 +148,8 @@ import lemonLimeAndShinePreview from "@/public/art/gallery/lemon-lime-and-shine.
 import tyingOneOffFor26Preview from "@/public/art/gallery/tying-one-off-for-26.jpg";
 import type { StaticImageData } from "next/image";
 
-// Every piece on the wall right now is this pad.
-const medium =
+// Older drawings are on this pad.
+const canson98Medium =
   "Graphite, alcohol marker, and colored pencil on Canson XL Mixed Media, 98 lb, 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4) and Deleter White 2 (デリーターホワイト2).";
 
 const pittsburghWinterMedium =
@@ -157,6 +157,9 @@ const pittsburghWinterMedium =
 
 const canson138Medium =
   "Graphite, alcohol marker, and colored pencil on Canson Mixed Media, 138 lb, 9 × 12 in. Linework with a G-pen (Gペン) and an A-pen (丸ペンA〈硬筆〉), in Deleter Black 4 (デリーターブラック4) and Deleter White 2 (デリーターホワイト2).";
+
+// Current pad, used going forward.
+const medium = canson138Medium;
 
 function pictureFor(swatch: StaticImageData) {
   return {
@@ -184,7 +187,7 @@ export const artworks: Artwork[] = [
       "A green-skinned figure with purple hair sits barefoot in a teal jacket and pink top, a rocket and an orange sun behind them. The collar plate reads D-953.",
     displayOrder: 1,
     featured: true,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.38 × 17.46 in",
     picture: pictureFor(d953Swatch),
   },
@@ -200,7 +203,7 @@ export const artworks: Artwork[] = [
     altText:
       "A seated figure with gray hair in a bun and glasses plays a guqin, wearing a pink top, a magenta robe, and green trousers, against an orange disc.",
     displayOrder: 2,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.15 × 17.74 in",
     picture: pictureFor(guqinSwatch),
   },
@@ -216,7 +219,7 @@ export const artworks: Artwork[] = [
     altText:
       "A seated figure in a pale yellow blazer, burgundy skirt, and platform boots holds a saxophone and a lit cigarette, with a teal panel behind them.",
     displayOrder: 3,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.74 × 17.18 in",
     picture: pictureFor(forDexterSwatch),
   },
@@ -232,7 +235,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with antennae and headphones wears a pale blue tunic and blue-striped thigh-high socks, spraying a yellow burst from a can. A yellow panel and pink marks are behind them.",
     displayOrder: 4,
-    medium,
+    medium: canson98Medium,
     dimensions: "10.82 × 15.12 in",
     picture: pictureFor(jetSetOverspraySwatch),
   },
@@ -248,7 +251,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with gray hair in a bun and a forehead jewel holds out a sheer purple dress, standing in front of a red panel in green shoes.",
     displayOrder: 5,
-    medium,
+    medium: canson98Medium,
     dimensions: "10.68 × 15.18 in",
     picture: pictureFor(tooShearSwatch),
   },
@@ -264,7 +267,7 @@ export const artworks: Artwork[] = [
     altText:
       "A blue-green figure in a pink halter and shorts points at a small flying robot with a heart on its screen. A magenta panel is behind them, with the word Boop written above the robot.",
     displayOrder: 6,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.24 × 19.73 in",
     picture: pictureFor(botBoopSwatch),
   },
@@ -280,7 +283,7 @@ export const artworks: Artwork[] = [
     altText:
       "A blue-skinned figure with pink hair and pointed ears walks barefoot in an orange tank top and olive trousers, a pink gachapon machine strapped to their back. An orange panel is behind them.",
     displayOrder: 7,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.79 × 17.11 in",
     picture: pictureFor(gachaponTravelerSwatch),
   },
@@ -296,7 +299,7 @@ export const artworks: Artwork[] = [
     altText:
       "A magenta-skinned figure with white hair and pointed ears plays a pipe that blows green bubbles, barefoot in a yellow wrap and brown shawl, in front of a green building.",
     displayOrder: 8,
-    medium,
+    medium: canson98Medium,
     dimensions: "11.71 × 15.78 in",
     picture: pictureFor(bubbleMaticSwatch),
   },
@@ -312,7 +315,7 @@ export const artworks: Artwork[] = [
     altText:
       "A blue-skinned figure in a yellow off-shoulder top, gray pleated skirt, and a yellow cap rests a bat on their shoulder, one bare foot on a baseball. A magenta wedge is behind them.",
     displayOrder: 9,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.47 × 16.07 in",
     picture: pictureFor(groundBallSwatch),
   },
@@ -328,7 +331,7 @@ export const artworks: Artwork[] = [
     altText:
       "A pink-skinned figure with orange hair in a high ponytail and purple sunglasses sits barefoot in a yellow dress on a round purple creature with a white face and teeth, a red phone at their ear.",
     displayOrder: 10,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.38 × 19.18 in",
     picture: pictureFor(itsALimitedEditionSwatch),
   },
@@ -344,7 +347,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with curly gray-green hair and glasses sits on a stool in a teal hoodie and red top, chin on one hand, teal leg warmers over orange sneakers, a turntable and a crate labeled Herb's against a green panel.",
     displayOrder: 11,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.69 × 17.58 in",
     picture: pictureFor(listeningPartySwatch),
   },
@@ -360,7 +363,7 @@ export const artworks: Artwork[] = [
     altText:
       "A green-skinned figure with pointed ears, curly gray hair, and glasses stands barefoot in a magenta geometric skirt and an orange wrap, one hand at their chin, beside a carved wooden Buddha.",
     displayOrder: 12,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.01 × 17.94 in",
     picture: pictureFor(sameSortaSwatch),
   },
@@ -376,7 +379,7 @@ export const artworks: Artwork[] = [
     altText:
       "A green-skinned figure with curly hair and glasses hangs barefoot in an olive dress, arms behind their head, a red sash down the center and one knee lifted, an anklet on that ankle, against a dark green circle.",
     displayOrder: 13,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.82 × 18.21 in",
     picture: pictureFor(soYouveArrivedSwatch),
   },
@@ -392,7 +395,7 @@ export const artworks: Artwork[] = [
     altText:
       "A brown-skinned figure with gray hair pinned in a bun and a gold hoop earring kneels in a dark green sleeveless dress with pink frog closures, playing a three-stringed lute with a square white body, against a yellow panel of concentric arcs.",
     displayOrder: 14,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.09 × 18.66 in",
     picture: pictureFor(echoMyLocationSwatch),
   },
@@ -408,7 +411,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short gray hair reclines barefoot in a magenta bodysuit and gray tights, a teal ukulele dotted with yellow stars across their lap, inside a yellow crescent moon with a closed eye and a mouth, against a blue field of stars.",
     displayOrder: 15,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.59 × 16.56 in",
     picture: pictureFor(ohMyPaperStarsSwatch),
   },
@@ -424,7 +427,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with long brown hair and a dangling earring reclines barefoot in a purple off-shoulder top, a chartreuse tank, and cuffed blue trousers, one sole toward the viewer, against a salmon panel and a teal spiral falling into a black center.",
     displayOrder: 16,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.08 × 16.96 in",
     picture: pictureFor(mindTheVoidSwatch),
   },
@@ -440,7 +443,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short brown hair sits barefoot on a wooden stool, hands clasped between their knees, in a pink tank top, blue shorts, and a yellow jacket tied at the waist, looking up, framed by magenta peonies and green vines on a dark green oval.",
     displayOrder: 17,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.65 × 17.06 in",
     picture: pictureFor(thoughtsInBloomSwatch),
   },
@@ -456,7 +459,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with long orange hair piled loosely, strands across the face and shoulders, wears yellow eyeshadow, long silver earrings, and a teal zip-front crop top, against a green panel.",
     displayOrder: 18,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.67 × 16.35 in",
     picture: pictureFor(emiGlamourOrBedHeadSwatch),
   },
@@ -472,7 +475,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with curly hair and round glasses sits barefoot among oversized mushrooms, chin on one hand, in a gray hoodie printed with small mushrooms and a long turquoise skirt.",
     displayOrder: 19,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.97 × 18.69 in",
     picture: pictureFor(itsKindOfAGlowUpSwatch),
   },
@@ -488,7 +491,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with gray curly hair piled up and pinned with a green pencil, thick white glasses, a gold nose ring, and small hoop earrings purses their lips, in a pink off-the-shoulder shirt against a dark green rectangle.",
     displayOrder: 20,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.1 × 17.92 in",
     picture: pictureFor(gonnaPoutAboutItSwatch),
   },
@@ -504,7 +507,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with shoulder-length brown hair and thick glasses, in a white collared shirt, blue vest, and dark jacket, holds a large knife and reaches toward a cheese board of cheddar, brie, swiss, and purple grapes on a round wooden table, against an orange rectangle.",
     displayOrder: 21,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.16 × 16.81 in",
     picture: pictureFor(justCutToTheCheeseSwatch),
   },
@@ -520,7 +523,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with curly hair in two buns, thick square glasses, and gold drop earrings sits barefoot on a wood television in a pink sleeveless turtleneck bodysuit, one hand behind their head, the screen and a panel behind them showing yellow, teal, olive, magenta, and blue bars.",
     displayOrder: 22,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.77 × 18.06 in",
     picture: pictureFor(pleaseAdjustYourSetSwatch),
   },
@@ -536,7 +539,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with long wavy auburn hair sits barefoot on a wooden stool in an olive off-the-shoulder sweater and brown briefs, one hand at the collar, against a yellow panel, between a Temperance card and a Hanged Man card.",
     displayOrder: 23,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.35 × 17.16 in",
     picture: pictureFor(betweenTheCardsSwatch),
   },
@@ -552,7 +555,7 @@ export const artworks: Artwork[] = [
     altText:
       "A green-skinned figure with brown hair in a bun, pointed ears, and square glasses reaches toward the viewer in an orange sleeveless top, pink nails, and a studded collar, with windows for dress, color, body, and legs around them and a green panel behind.",
     displayOrder: 24,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.47 × 16.76 in",
     picture: pictureFor(adjustmentsArePossibleSwatch),
   },
@@ -568,7 +571,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short curly gray hair and square glasses stands barefoot in a gold halter and a magenta skirt with a high slit, finger pistols raised and a holster at the hip, beside a seated figure in a red dress and fur stole holding a cocktail, against an orange disc and a dark green panel.",
     displayOrder: 25,
-    medium,
+    medium: canson98Medium,
     dimensions: "12 × 15.54 in",
     picture: pictureFor(iDidntAnticipateFingerPistolsSwatch),
   },
@@ -584,7 +587,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short curly gray hair, a white streak, and pink-framed glasses stands barefoot in a wide stance, both index fingers at their temples, in a teal off-the-shoulder dress, a green pendant, and slouchy leg warmers that shift from orange to pink, against an orange band.",
     displayOrder: 26,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.42 × 14.97 in",
     picture: pictureFor(bothDirectionsBlowYourMindSwatch),
   },
@@ -600,7 +603,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure in a short red Santa dress with white fur trim, a black belt, and a floppy Santa hat stands barefoot in an open blue gift box, holding the hem of the skirt, against a green Christmas-tree shape hung with red, teal, gold, and cream ornaments.",
     displayOrder: 27,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.78 × 17.6 in",
     picture: pictureFor(presenceUnderTheTreeSwatch),
   },
@@ -616,7 +619,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short brown hair, green eyes, and a row of green stars on one shoulder sits barefoot in a torn green sweater marked with an orange crown, a brown skirt, and gold lightning-bolt earrings, against a hot-pink panel, with two mice at the upper left.",
     displayOrder: 28,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.75 × 17.52 in",
     picture: pictureFor(aKingOfSortsSwatch),
   },
@@ -632,7 +635,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short curly gray-green hair and rectangular glasses sits barefoot in a yellow sleeveless turtleneck and gray shorts, a long brown stick across their lap, in front of a gray doorway marked 1615 A with a teal curtain and a magenta panel. A neon sign above the door reads Massage Open.",
     displayOrder: 29,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.38 × 17.84 in",
     picture: pictureFor(signSaysOpenSwatch),
   },
@@ -648,7 +651,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short curly gray hair and pink glasses stands in a teal parka with a brown fur hood, a mint v-neck, mustard shorts, pink slouch socks, and pale blue shoes, beside a snowman with a carrot nose, a blue and magenta striped scarf, coal buttons, and a top hat fallen at its feet, against an orange panel.",
     displayOrder: 30,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.05 × 19.2 in",
     picture: pictureFor(encroachingWinterSwatch),
   },
@@ -664,7 +667,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short magenta hair and green star stickers stands barefoot inside a tall glass test tube, in an open white lab coat, green gloves, and torn gray thigh-high stockings, with a star tattoo on one arm. Two mice in lab coats stand beside the tube, one holding a beaker, against yellow and green circles.",
     displayOrder: 31,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.29 × 17.38 in",
     picture: pictureFor(labRatsSwatch),
   },
@@ -680,7 +683,7 @@ export const artworks: Artwork[] = [
     altText:
       "A green-skinned figure with long orange hair sits barefoot on an open yellow suitcase, in a pink robe, a blue cowl, purple shorts, and a white belt. Clothes spill from the case, with a small brown bottle, a red ball of yarn, and a mouse among them.",
     displayOrder: 32,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.6 × 18.53 in",
     picture: pictureFor(didIPackATowelSwatch),
   },
@@ -696,7 +699,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with a silver bob, green eyes, green drop earrings, and green nails sits on a gray ledge in an oversized yellow jacket, a black top, teal pants, and yellow heels, against a hot-pink panel with a palm at the upper left.",
     displayOrder: 33,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.31 × 17.78 in",
     picture: pictureFor(theSituationEscalatesSwatch),
   },
@@ -712,7 +715,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with gray hair in a bun and white glasses stands barefoot in a hot-pink tank top and black shorts, holding a large monstera in a brown pot, against a dark blue circle. One mouse peeks from the leaves, and two mice on the ground carry small cacti, one with a pink flower.",
     displayOrder: 34,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.18 × 19.87 in",
     picture: pictureFor(weGrowAtOurOwnPaceSwatch),
   },
@@ -728,7 +731,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with long brown hair and purple glasses stands barefoot in a white double-breasted chef's coat and olive shorts, one hand on a hip, holding a wooden charcuterie board overhead against a purple panel. The board carries grapes, cheese, bread, and olives. One mouse hangs from the board's edge and another stands on the board ringing a bell.",
     displayOrder: 35,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.34 × 18.97 in",
     picture: pictureFor(fullServiceSwatch),
   },
@@ -744,7 +747,7 @@ export const artworks: Artwork[] = [
     altText:
       "Two figures stand against an orange circle and a purple block. The pale blue figure has silver hair, a pink crop top, pink shorts, and pink boots, and holds a silver pistol. The green figure has pink hair, black stars on one arm, a yellow crop top, yellow shorts, and yellow boots, and holds a gold pistol. A small spaceship flies above them, and a mouse stands at their feet.",
     displayOrder: 36,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.09 × 18.2 in",
     picture: pictureFor(ruRuRumiRouletteSwatch),
   },
@@ -760,7 +763,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with a silver bob, round panda ears, and a black nose sits barefoot on a pink sofa in a lime tank top and matching tights, a brown jacket off one shoulder, holding a lit cigarette. A green panel stands behind the sofa. A mouse in a pink top stands on the cushion.",
     displayOrder: 37,
-    medium,
+    medium: canson98Medium,
     dimensions: "13.42 × 17.84 in",
     picture: pictureFor(momoThePandaYouNeedSomethingSwatch),
   },
@@ -776,7 +779,7 @@ export const artworks: Artwork[] = [
     altText:
       "A barefoot figure with a brown bob, a pink mark on one cheek, and white hand wraps stands in a teal crop top and teal shorts with pink trim, one fist against a red heavy bag. The bag hangs from a chain and has a drawn eye, a green teardrop, a torn patch, and a stitched seam. An orange panel is behind them. One mouse clings to the top of the bag, and another stands on the floor holding a pink ribbon.",
     displayOrder: 38,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.76 × 19.67 in",
     picture: pictureFor(onePunchIsEnoughSwatch),
   },
@@ -792,7 +795,7 @@ export const artworks: Artwork[] = [
     altText:
       "Two barefoot fox-eared figures stand against a circle split between burgundy and yellow, with two red flags on the yellow half. The left figure has pink hair, a straw hat with a leaf, a green shirt, blue shorts, and a tool belt, and holds a paper lantern and a folded paper. A ringed brown tail hangs behind them. The right figure has green hair, a large white tail, and an orange outfit, one hand on a hip and the other shading their eyes. A red line runs along the ground.",
     displayOrder: 39,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.55 × 17.46 in",
     picture: pictureFor(outFoxAFoxSwatch),
   },
@@ -808,7 +811,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with short silver hair, pink eye makeup, and a yellow flower at one ear kneels on a tightrope in a pink dress with a gold sash and yellow ruffles, pink strappy heels, and a flowing teal scarf held overhead. An orange panel stands behind them. One mouse in a pink bow stands on the rope, and another mouse hangs from a pink ribbon.",
     displayOrder: 40,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.65 × 16.57 in",
     picture: pictureFor(beingYourselfWithoutANetSwatch),
   },
@@ -824,7 +827,7 @@ export const artworks: Artwork[] = [
     altText:
       "A barefoot figure with long red hair stands in an orange tank top and wide blue jeans, one hand on a hip, holding a lime-green shirt patterned with yellow ducks. A seated figure with curly gray hair, white glasses, and a gold earring sits cross-legged in an orange tank top and dark pants, arms folded. A green panel stands behind them. One mouse in a green top stands on the panel, and another mouse in a pink top sits on the seated figure's knee.",
     displayOrder: 41,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.61 × 16.47 in",
     picture: pictureFor(whyAreYouLikeThisSwatch),
   },
@@ -840,7 +843,7 @@ export const artworks: Artwork[] = [
     altText:
       "A green-skinned figure with pointed ears, short green hair, and gold cheek marks stands in a white ruff, a yellow diamond sleeve, and a purple-and-pink harlequin suit, one arm raised toward an orange panel with yellow rings. A long green tail curves beside them. They wear purple heels with white pom-poms. One mouse rides a unicycle, and another mouse juggles.",
     displayOrder: 42,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.59 × 18.08 in",
     picture: pictureFor(aThreeRingSituationSwatch),
   },
@@ -856,7 +859,7 @@ export const artworks: Artwork[] = [
     altText:
       "Two figures walk hand in hand. The left figure has long orange hair, a pink bow, and a small winged creature on one shoulder, and wears an off-shoulder pink sweater, a magenta pleated skirt, and pink heels. The right figure has short brown hair, a pink high-neck crop top, teal shorts, a brown belt, and gray sneakers, and holds a bouquet of red and yellow tulips. A yellow disc stands behind them. A second winged figure with a bow floats at the upper right.",
     displayOrder: 43,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.77 × 17.42 in",
     picture: pictureFor(sneakAttackSwatch),
   },
@@ -888,7 +891,7 @@ export const artworks: Artwork[] = [
     altText:
       "A figure with long wavy orange hair and round sunglasses sits at a table in a yellow sleeveless top, chin resting on one hand, pouring from a pale carton labeled KWIR into a pink cup and saucer. Teal polish covers the nails. A lime-green triangle stands behind them.",
     displayOrder: 45,
-    medium,
+    medium: canson98Medium,
     dimensions: "12.75 × 17.22 in",
     picture: pictureFor(iNeverGoWithoutItSwatch),
   },
