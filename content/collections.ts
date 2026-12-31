@@ -104,6 +104,7 @@ export const collections: Collection[] = [
       "i-never-go-without-it",
       "sparkle-and-shine",
       "sani-tea",
+      "tying-one-off-for-26",
     ],
   },
   {

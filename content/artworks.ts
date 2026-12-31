@@ -95,6 +95,8 @@ import saniTea from "@/public/art/sani-tea.jpg";
 import saniTeaSwatch from "@/public/art/sani-tea-swatch.png";
 import lemonLimeAndShine from "@/public/art/lemon-lime-and-shine.jpg";
 import lemonLimeAndShineSwatch from "@/public/art/lemon-lime-and-shine-swatch.png";
+import tyingOneOffFor26 from "@/public/art/tying-one-off-for-26.jpg";
+import tyingOneOffFor26Swatch from "@/public/art/tying-one-off-for-26-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -143,6 +145,7 @@ import iNeverGoWithoutItPreview from "@/public/art/gallery/i-never-go-without-it
 import sparkleAndShinePreview from "@/public/art/gallery/sparkle-and-shine.jpg";
 import saniTeaPreview from "@/public/art/gallery/sani-tea.jpg";
 import lemonLimeAndShinePreview from "@/public/art/gallery/lemon-lime-and-shine.jpg";
+import tyingOneOffFor26Preview from "@/public/art/gallery/tying-one-off-for-26.jpg";
 import type { StaticImageData } from "next/image";
 
 // Every piece on the wall right now is this pad.
@@ -936,5 +939,21 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "13.35 × 17.92 in",
     picture: pictureFor(lemonLimeAndShineSwatch),
+  },
+  {
+    id: "tying-one-off-for-26",
+    slug: "tying-one-off-for-26",
+    title: "Tying one off for 26",
+    year: 2026,
+    image: tyingOneOffFor26,
+    thumbnail: tyingOneOffFor26Preview,
+    imageWidth: tyingOneOffFor26.width,
+    imageHeight: tyingOneOffFor26.height,
+    altText:
+      "A figure with short gray hair, teal eyeshadow, and dangling earrings reclines in a worn office chair, one arm raised with a cocktail glass, the other holding a pink-and-teal striped necktie. They wear a sheer beige blouse over a dark bra, a dark skirt, a belt, sheer tights, and patterned heels. A pink rectangle stands behind the chair. A small table holds a beige telephone, a pink notebook, a glass, and a KWIR bottle.",
+    displayOrder: 49,
+    medium,
+    dimensions: "12.77 × 17.82 in",
+    picture: pictureFor(tyingOneOffFor26Swatch),
   },
 ];
