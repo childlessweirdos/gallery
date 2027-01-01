@@ -97,6 +97,18 @@ import lemonLimeAndShine from "@/public/art/lemon-lime-and-shine.jpg";
 import lemonLimeAndShineSwatch from "@/public/art/lemon-lime-and-shine-swatch.png";
 import tyingOneOffFor26 from "@/public/art/tying-one-off-for-26.jpg";
 import tyingOneOffFor26Swatch from "@/public/art/tying-one-off-for-26-swatch.png";
+import hundredAcreSleepover from "@/public/art/100-acre-sleepover.jpg";
+import hundredAcreSleepoverSwatch from "@/public/art/100-acre-sleepover-swatch.png";
+import burgerAndATrim from "@/public/art/burger-and-a-trim.jpg";
+import burgerAndATrimSwatch from "@/public/art/burger-and-a-trim-swatch.png";
+import flapperAndMartini from "@/public/art/flapper-and-martini.jpg";
+import flapperAndMartiniSwatch from "@/public/art/flapper-and-martini-swatch.png";
+import markAntonyAndCleopatra from "@/public/art/mark-antony-and-cleopatra.jpg";
+import markAntonyAndCleopatraSwatch from "@/public/art/mark-antony-and-cleopatra-swatch.png";
+import theCreedOfTheAssassin from "@/public/art/the-creed-of-the-assassin.jpg";
+import theCreedOfTheAssassinSwatch from "@/public/art/the-creed-of-the-assassin-swatch.png";
+import theLordAndTheLady from "@/public/art/the-lord-and-the-lady.jpg";
+import theLordAndTheLadySwatch from "@/public/art/the-lord-and-the-lady-swatch.png";
 import d953Preview from "@/public/art/gallery/d-953.jpg";
 import guqinPreview from "@/public/art/gallery/guqin.jpg";
 import forDexterPreview from "@/public/art/gallery/for-dexter.jpg";
@@ -146,6 +158,12 @@ import sparkleAndShinePreview from "@/public/art/gallery/sparkle-and-shine.jpg";
 import saniTeaPreview from "@/public/art/gallery/sani-tea.jpg";
 import lemonLimeAndShinePreview from "@/public/art/gallery/lemon-lime-and-shine.jpg";
 import tyingOneOffFor26Preview from "@/public/art/gallery/tying-one-off-for-26.jpg";
+import hundredAcreSleepoverPreview from "@/public/art/gallery/100-acre-sleepover.jpg";
+import burgerAndATrimPreview from "@/public/art/gallery/burger-and-a-trim.jpg";
+import flapperAndMartiniPreview from "@/public/art/gallery/flapper-and-martini.jpg";
+import markAntonyAndCleopatraPreview from "@/public/art/gallery/mark-antony-and-cleopatra.jpg";
+import theCreedOfTheAssassinPreview from "@/public/art/gallery/the-creed-of-the-assassin.jpg";
+import theLordAndTheLadyPreview from "@/public/art/gallery/the-lord-and-the-lady.jpg";
 import type { StaticImageData } from "next/image";
 
 // Older drawings are on this pad.
@@ -958,5 +976,101 @@ export const artworks: Artwork[] = [
     medium,
     dimensions: "12.77 × 17.82 in",
     picture: pictureFor(tyingOneOffFor26Swatch),
+  },
+  {
+    id: "100-acre-sleepover",
+    slug: "100-acre-sleepover",
+    title: "100 Acre Sleepover",
+    year: 2026,
+    image: hundredAcreSleepover,
+    thumbnail: hundredAcreSleepoverPreview,
+    imageWidth: hundredAcreSleepover.width,
+    imageHeight: hundredAcreSleepover.height,
+    altText:
+      "Two figures stand close in hooded onesies. The left figure wears a yellow bear hood with round ears, a maroon shirt, and brown shoes, and holds a pale yellow pillow. The right figure wears an orange tiger hood and a striped orange onesie with sandals. A red balloon floats at the upper left, against teal and dark green geometric trees.",
+    displayOrder: 50,
+    medium: canson98Medium,
+    dimensions: "12 × 15.97 in",
+    picture: pictureFor(hundredAcreSleepoverSwatch),
+  },
+  {
+    id: "burger-and-a-trim",
+    slug: "burger-and-a-trim",
+    title: "Burger and a Trim",
+    year: 2026,
+    image: burgerAndATrim,
+    thumbnail: burgerAndATrimPreview,
+    imageWidth: burgerAndATrim.width,
+    imageHeight: burgerAndATrim.height,
+    altText:
+      "Two figures stand side by side in matching beige aprons. The left figure has a mustache, a white T-shirt, dark pants, and tan shoes, and holds a burger on a small plate. The right figure has long brown hair, red glasses, a maroon shirt, blue pants, white socks, and sandals. A cardboard box labeled BURGERS OF THE DAY sits behind them, against yellow and green panels.",
+    displayOrder: 51,
+    medium: canson98Medium,
+    dimensions: "12.41 × 17.08 in",
+    picture: pictureFor(burgerAndATrimSwatch),
+  },
+  {
+    id: "flapper-and-martini",
+    slug: "flapper-and-martini",
+    title: "Flapper and Martini",
+    year: 2026,
+    image: flapperAndMartini,
+    thumbnail: flapperAndMartiniPreview,
+    imageWidth: flapperAndMartini.width,
+    imageHeight: flapperAndMartini.height,
+    altText:
+      "Two figures stand against a tall magenta rectangle. The left figure has silver hair in a bun, green glasses, olive earrings, a white coat over a gray hoodie with yellow lining, and white Mary Janes, and holds a large olive under one arm. The right figure has brown hair with a red flower, glasses, a red fringed flapper dress, and dark shoes, one hand in a pocket.",
+    displayOrder: 52,
+    medium: canson98Medium,
+    dimensions: "12.34 × 16.49 in",
+    picture: pictureFor(flapperAndMartiniSwatch),
+  },
+  {
+    id: "mark-antony-and-cleopatra",
+    slug: "mark-antony-and-cleopatra",
+    title: "Mark Antony and Cleopatra",
+    year: 2026,
+    image: markAntonyAndCleopatra,
+    thumbnail: markAntonyAndCleopatraPreview,
+    imageWidth: markAntonyAndCleopatra.width,
+    imageHeight: markAntonyAndCleopatra.height,
+    altText:
+      "Two figures stand together in front of a magenta disc speckled with gold. The left figure has a beard, a gold headband, a black tunic with a gold animal motif, a red sash and draped skirt, a gold armband, and sandals. The right figure has long black hair, a gold headband, a black dress with a gold scale bodice, and a sheer dark overlay, one hand resting on the other figure.",
+    displayOrder: 53,
+    medium: canson98Medium,
+    dimensions: "13.08 × 18.44 in",
+    picture: pictureFor(markAntonyAndCleopatraSwatch),
+  },
+  {
+    id: "the-creed-of-the-assassin",
+    slug: "the-creed-of-the-assassin",
+    title: "The Creed of the Assassin",
+    year: 2026,
+    image: theCreedOfTheAssassin,
+    thumbnail: theCreedOfTheAssassinPreview,
+    imageWidth: theCreedOfTheAssassin.width,
+    imageHeight: theCreedOfTheAssassin.height,
+    altText:
+      "A crouching figure with wavy blond hair, glasses, and a beard wears a white hooded coat, a brown leather vest and bracers, rust-colored pants, and tall brown boots. One hand holds a short blade, the other is planted on a red platform, and a hidden blade extends from the left wrist. Two red bars stand behind them.",
+    displayOrder: 54,
+    medium: canson98Medium,
+    dimensions: "12.84 × 17.05 in",
+    picture: pictureFor(theCreedOfTheAssassinSwatch),
+  },
+  {
+    id: "the-lord-and-the-lady",
+    slug: "the-lord-and-the-lady",
+    title: "The Lord and the Lady",
+    year: 2026,
+    image: theLordAndTheLady,
+    thumbnail: theLordAndTheLadyPreview,
+    imageWidth: theLordAndTheLady.width,
+    imageHeight: theLordAndTheLady.height,
+    altText:
+      "Two figures in powdered wigs stand before a large orange fleur-de-lis. The left figure wears a blue tricorn, a blue coat with gold trim, a yellow waistcoat, white stockings, and black shoes. The right figure wears a blue hat with a white feather, a yellow gown patterned with teal flowers, lace sleeves, and a peach underskirt, hands clasped in front.",
+    displayOrder: 55,
+    medium: canson98Medium,
+    dimensions: "13.03 × 17.84 in",
+    picture: pictureFor(theLordAndTheLadySwatch),
   },
 ];

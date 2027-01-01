@@ -3,7 +3,7 @@
  *
  * A drawing can sit in more than one list. The order here is the order
  * on that collection's wall. To rename Beautifully Strange, change its title.
- * To show Halloweenies after the holidays, set enabled to true.
+ * Halloweenies is the favorite-costume series.
  */
 export type Collection = {
   id: string;
@@ -111,11 +111,18 @@ export const collections: Collection[] = [
     id: "halloweenies",
     slug: "halloweenies",
     title: "Halloweenies",
-    subtitle: "The family portraits.",
-    description: "The Halloweenies family portrait series.",
-    enabled: false,
+    subtitle: "Favorite Halloween costumes.",
+    description: "Favorite Halloween costumes, drawn as family portraits.",
+    enabled: true,
     displayOrder: 4,
-    pieces: [],
+    pieces: [
+      "100-acre-sleepover",
+      "burger-and-a-trim",
+      "flapper-and-martini",
+      "mark-antony-and-cleopatra",
+      "the-creed-of-the-assassin",
+      "the-lord-and-the-lady",
+    ],
   },
   {
     id: "wild-downtown",
